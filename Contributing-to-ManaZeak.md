@@ -1,5 +1,3 @@
-# Contributing to ManaZeak
-
 Any contribution, of any type is welcome! Here are some guidelines on how you can help improve ManaZeak.
 
 ## Feature suggestion
