@@ -119,3 +119,5 @@ $myLocalVar: 0;
 }
 
 ```
+
+This entry is the content of CONTRIBUTING.md ;)
