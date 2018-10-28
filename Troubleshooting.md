@@ -7,4 +7,5 @@ Depending on your configuration, ManaZeak can start improperly. If such a situat
 This means the nginx docker container isn't working properly.
 
 Try to run ``docker start manazeak_nginx``.
+
 If the problem persists, try to run ``./mzk.sh repy`` to restart the app and make the migration if needed, then start again the nginx container.
