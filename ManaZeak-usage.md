@@ -22,6 +22,8 @@ The first user that will sign in into the app will be the app administrator. Whe
 
 When declaring your libraries, prefix your path with ```/library/``` since ``/library/`` is equal to the path you gave in the ``./mzk.sh init`` wizard. Those declared libraries will be declared for every user in the app.
 
+However, if not everything went as expected, you might check the [Troubleshooting](https://github.com/Squadella/ManaZeak/wiki/Troubleshooting) entry to get some help.
+
 ## ManaZeak script options
 
 ```
