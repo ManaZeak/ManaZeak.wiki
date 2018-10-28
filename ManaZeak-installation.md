@@ -16,7 +16,7 @@ This will prompt you a wizard, to fill the database path and the library root pa
 
 ``./mzk.sh dev`` or ``./mkz.sh prod``
 
-Finally, if everything is OK with [Docker](https://github.com/docker) and with [Webpack](https://github.com/webpack/webpack), grab a browser and go to [127.0.0.1/](127.0.0.1/).
+Finally, if everything is OK with [Docker](https://github.com/docker) and with [Webpack](https://github.com/webpack/webpack), grab a browser and go to [127.0.0.1/](127.0.0.1/)
 
 The first user that will sign in into the app will be the app administrator. When the first user log in ManaZeak, he will be ask to create a library. 
 
