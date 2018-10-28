@@ -25,8 +25,6 @@ When declaring your libraries, prefix your path with ```/library/``` since ``/li
 ## ManaZeak script options
 
 ```
-#  ManaZeak-cli v0.1.1, available commands:
-#
 #  ./mzk.sh init : Run the initialisation wizard
 #  ./mzk.sh build : Build ManaZeak
 #
