@@ -1,4 +1,4 @@
-Depending on your configuration, ManaZeak can start improperly. If such a situation happen, try first to run ``docker ps -a`` to see if all containers are running. See also the ManaZeak script usage for more commands.
+Depending on your configuration, ManaZeak can start improperly. If such a situation happen, try first to run ``docker ps -a`` to see if all containers are running. See also the [ManaZeak usage entry](https://github.com/Squadella/ManaZeak/wiki/ManaZeak-usage) for more commands.
 
 
 ## Problem loading page
