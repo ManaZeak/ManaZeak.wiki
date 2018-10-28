@@ -10,10 +10,6 @@ Another easy way to help us out is to report any bug you could (will?) encounter
 
 ## Code contribution
 
- If you are brave enough to read our code and you want to add pieces of code, please use the following guidelines :
-
-#### Pull request
-
 When you make a pull request, first of all thank you! Please explain your feature (documented code is a :ok_hand:), also remain available if we have questions before merging. Finally, we recommend you to read this [Github](https://github.com/blog/1943-how-to-write-the-perfect-pull-request) article, which is a good start on how to do a clean pull request. Again, thank you!
 
 This entry is the content of CONTRIBUTING.md ;)
