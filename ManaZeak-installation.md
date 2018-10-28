@@ -1,14 +1,3 @@
-<p align="center" style="margin-bottom: 25px">
-    <img src="https://manazeak.org/static/img/logo/manazeak-bg.png" width="740" height="419" />
-</p>
-
-[![Build Status](https://travis-ci.org/Squadella/ManaZeak.svg?branch=master)](https://travis-ci.org/Squadella/ManaZeak)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=ManaZeak&metric=alert_status)](https://sonarcloud.io/dashboard?id=ManaZeak)
-
-Are you fed up getting commercials while listening to your music online ? We are too. This is ManaZeak, a self-hostable web application that is based on your musical library. Share it with friends, with no restrictions and enjoy together your exquisite array of musical genius!
-
-## Get Started
-
 ManaZeak shall be installed on a Linux distribution with the following packages installed (refer to your distribution package manager for installation):
 
 ``docker``
@@ -31,21 +20,3 @@ Finally, if everything is OK with [Docker](https://github.com/docker) and with [
 The first user that will sign in into the app will be the app administrator. When the first user log in ManaZeak, he will be ask to create a library. 
 
 When declaring your libraries, prefix your path with ```/library/``` since ``/library/`` is equal to the path you gave in the ``./mzk.sh init`` wizard. Those declared libraries will be declared for every user in the app.
-
-## Technologies
-[d3.js](https://github.com/d3/d3) |
-[Django](https://github.com/django/django) |
-[Docker](https://github.com/docker) |
-[Postgresql](https://github.com/postgres/postgres) |
-[SyncThing](https://github.com/syncthing/syncthing) |
-[Webpack](https://github.com/webpack/webpack)
-
-## Contributors
-[Arthur Beaulieu](https://github.com/ArthurBeaulieu) (Maintainer) |
-[Pierre Bouniol](https://github.com/Squadella) (Maintainer)
-
-[Valentin Peiro](https://github.com/Oxydiz) |
-[Pierre-Balthazar Donadieu de Lavit](https://github.com/Belash) |
-[Armand Vignat](https://github.com/avignat) |
-[Guilhem Piat](https://github.com/Syncrossus) |
-[Laetitia Genin](http://lmgtfy.com/?q=Laetitia+Genin)
