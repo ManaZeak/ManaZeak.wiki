@@ -1,28 +1,51 @@
-#### Dependencies
+<p align="center" style="margin-bottom: 25px">
+    <img src="https://manazeak.org/static/img/logo/manazeak-bg.png" width="740" height="419" />
+</p>
 
-To install, refer to your distribution package manager.
+[![Build Status](https://travis-ci.org/Squadella/ManaZeak.svg?branch=master)](https://travis-ci.org/Squadella/ManaZeak)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=ManaZeak&metric=alert_status)](https://sonarcloud.io/dashboard?id=ManaZeak)
 
-- ```docker```
-- ```docker-compose```
-- ```npm```
+Are you fed up getting commercials while listening to your music online ? We are too. This is ManaZeak, a self-hostable web application that is based on your musical library. Share it with friends, with no restrictions and enjoy together your exquisite array of musical genius!
 
-#### Installation
+## Get Started
 
+ManaZeak shall be installed on a Linux distribution with the following packages installed (refer to your distribution package manager for installation):
 
-In order to make an instance work, run the following commands on a Linux system :
-- ```$ git clone https://github.com/Squadella/ManaZeak```
-- ```$ cd ManaZeak; cp docker-compose.yml.example docker-compose.yml```
+``docker``
+``docker-compose``
+``npm``
 
-Open the newly created  ```docker-compose.yml``` and replace all ```/PATH/TO/LIBRARY``` inside it with the path of your musical collection root directory (absolute path). Also, replace ``/PATH/TO/DB_DATA`` with the path you want ManaZeak to save its database in (absolute path, please don't ``./db_data``). Then keep going with :
+Once dependencies requirements are met, clone the project to your machine and init the ManaZeak app:
 
-- ```$ ./mzk.sh init``` (This may take a while, go grab some coffee...)
-- ``$ ./mzk.sh dev`` or ``$ ./mzk.sh prod``
+``git clone https://github.com/Squadella/ManaZeak``
 
-If everything is OK with [Docker](https://github.com/docker) and with [Webpack](https://github.com/webpack/webpack), grab a browser and go to [127.0.0.1/](127.0.0.1/) (or a production address, but keep in mind that this is an experimental  software).
+``cd ManaZeak``
 
-#### Setup
-- You can now create an user : it will be an admin acount.
-- You have to declare your libraries from this admin acount.
-- It's cooked, go check the admin panel to tune the app!
+`` ./mzk.sh init``
 
-**NB**: *When declaring your libraries in ManaZeak, don't forget to prefix your path with ```/library/```. Those declared libraries will be declared for every user (already registered or new ones) in the app.*
+This will prompt you a wizard, to fill the database path and the library root path. Then you can run the app:
+
+``./mzk.sh dev`` or ``./mkz.sh prod``
+
+Finally, if everything is OK with [Docker](https://github.com/docker) and with [Webpack](https://github.com/webpack/webpack), grab a browser and go to [127.0.0.1/](127.0.0.1/)
+The first user that will sign in into the app will be the app administrator. When the first user log in ManaZeak, he will be ask to create a library. 
+
+When declaring your libraries, prefix your path with ```/library/``` since ``/library/`` is equal to the path you gave in the ``./mzk.sh init`` wizard. Those declared libraries will be declared for every user in the app.
+
+## Technologies
+[d3.js](https://github.com/d3/d3) |
+[Django](https://github.com/django/django) |
+[Docker](https://github.com/docker) |
+[Postgresql](https://github.com/postgres/postgres) |
+[SyncThing](https://github.com/syncthing/syncthing) |
+[Webpack](https://github.com/webpack/webpack)
+
+## Contributors
+[Arthur Beaulieu](https://github.com/ArthurBeaulieu) (Maintainer) |
+[Pierre Bouniol](https://github.com/Squadella) (Maintainer)
+
+[Valentin Peiro](https://github.com/Oxydiz) |
+[Pierre-Balthazar Donadieu de Lavit](https://github.com/Belash) |
+[Armand Vignat](https://github.com/avignat) |
+[Guilhem Piat](https://github.com/Syncrossus) |
+[Laetitia Genin](http://lmgtfy.com/?q=Laetitia+Genin)
