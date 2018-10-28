@@ -1,4 +1,4 @@
-<p align="center" style="margin-bottom: 25px; padding: 25px;">
+<p align="center" style="margin-bottom: 25px">
     <img src="https://manazeak.org/static/img/logo/manazeak-bg.png" width="740" height="419" />
 </p>
 
