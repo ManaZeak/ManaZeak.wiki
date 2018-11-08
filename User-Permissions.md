@@ -1,4 +1,4 @@
-**Developement wiki page**
+**Wiki page for developpers**
 
 There is several permission a user can have. At any time, you can can use the ``mzk.user.hasPermission('XXXX')`` method, where ``XXXX`` is the apropriate permission code to test the user permissions. Those permissions are:
 
