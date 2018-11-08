@@ -2,24 +2,24 @@
 
 There is several permission a user can have. At any time, you can can use the ``mzk.user.hasPermission('XXXX')`` method, where ``XXXX`` is the apropriate permission code to test the user permissions. Those permissions are:
 
-- login (naab)
-- listen to music (naab)
-- create a wish (User std)
-- submit a tag (User std)
-- upload (User std)
-- right to sponsor (User std)
-- stats access to the child stats (User std)
-- access to user stats (User std)
-- access to all the family stats (Modo)
-- wish review , tags (Modo)
-- access to libraries' global stats (Modo)
-- change genre description (Modo)
-- tag edition (Admin)
-- approve an upload (Admin)
-- library creation/deletion (Admin)
-- access to all stats (Admin)
-- access to adminView (Admin)
-- edit user groups (Admin)
-- access to all the family tree (Admin)
-- grant user permission (Root)
-- coin gift (Root)
+- LOGI - Login
+- PLAY - Listen to music
+- WISH - Wish submission
+- TAGS - Tag submission
+- UPLD - Track(s) upload
+- SPON - Right to sponsor new user
+- STCH - Access to the child stats
+- STAT - Access to user stats
+- STFA - Access to all the family stats
+- WISR - Wishes review
+- STAL - Access to libraries' global stats
+- DESC - Change genre description
+- TAGE - Tag edition
+- UPAP - Approve uploaded tracks
+- LIBR - library creation/deletion
+- STAA - Access to all stats
+- ADMV - Access to the admin panel
+- GRPE - Edit user groups
+- FTAL - Access to all the family tree
+- GAPR - Grant user permission
+- COIN - Give coins
