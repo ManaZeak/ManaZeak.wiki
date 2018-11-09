@@ -2,6 +2,6 @@
 - [ManaZeak usage](https://github.com/Squadella/ManaZeak/wiki/ManaZeak-usage)
 - [Troubleshooting](https://github.com/Squadella/ManaZeak/wiki/Troubleshooting)
 
-### Developers :
+### Developers
 
 - [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/User-Permissions)
