@@ -1,5 +1,3 @@
-# Physical libraries guidelines
-
 ManaZeak app relies on a structured tree of folders to build its internal libraries. You can of course set them the way you want, however, we recommend the following guidelines to ensure the best experience in ManaZeak.
 
 Because segmentation is key, ManaZeak as a whole should be composed of three main libraries: ManaZeakArtists, ManaZeakCompilations and ManaZeakMixes.
