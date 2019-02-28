@@ -24,15 +24,17 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 
 - All artists folder must contain a *500x500* artist image (preferably **.jpg**, since they are embedded in tracks), named exactly after the artist folder, with the same naming restrictions, except for trailing dots.
 
-- All albums folder must contain a *1000x1000* album art (preferably **.jpg**, since they are embedded in tracks), named using the following pattern: **%release artist% - %year% - %album title% - Front**
+- All albums folder might contain a *1000x1000* album art (preferably **.jpg**, since they are embedded in tracks), named using the following pattern: **%release artist% - %year% - %album title% - Front**
 
-- All albums folder must be filled with its tracks as supported audio files (**.mp3** and **.flac**), named using the following pattern: **%release artist% - %year% - %album title% - %disc number%%track number% - %artist% - %title%**
+- All albums folder must contain supported audio files (**.mp3** and **.flac**), named using the following pattern: **%release artist% - %year% - %album title% - %disc number%%track number% - %artist% - %title%**
 
-*NB1:* The **%release artist%** must be the same as the artist folder name
+*NB:*
+- The **%release artist%** must be the same as the artist folder name
+- If the title contains a featured artist/remix artist, the **%featuring%** or **%remixer%** must be retrieved from the **%title%**
+- Quotes or double quotes are strictly forbidden in title (must be replaced with `-`), so are parenthesis*
+- If **%release artist%**, **%artist%**, **%featuring%** or **%remixer%** is composed of more than one name, they must be alphabetically ordered and colon separated (**,** ).
 
-*NB2:* If the title contains a featured artist/remix artist, the **%featuring%**/**%remixer%** must be retrieved from the **%title%**
-
-*NB3:* If **%release artist%**, **%artist%**, **%featuring%** or **%remixer%** is composed of more than one name, they must be alphabetically ordered and colon separated (**,** ).
+*If you are a regex master, mp to clear this parenthesis restriction..
 
 ```
 + MzkA
