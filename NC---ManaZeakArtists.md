@@ -29,9 +29,9 @@ Let's take an example we will fill following the *MzkA* convention. Here you can
 Now that the library's skeleton is built, one has to fill it with files. Those can be both audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
 
 - all artists folder must contain a *500x500* artist image (preferably *.jpg*, since they are embedded in tracks), named exactly after the artist folder, with the same naming restrictions, except for trailing dots ;
-- all albums folder might contain a *1000x1000* album art (preferably *.jpg*, since they are embedded in tracks), named using the following pattern : 
+- all albums folder might contain a *1000x1000* album art (preferably *.jpg*, since they are embedded in tracks), named using the following pattern :
 `%release artist% - %year% - %album title% - Front` ;
-- all albums folder must contain supported audio files (*.mp3* and *.flac*), named using the following pattern: 
+- all albums folder must contain supported audio files (*.mp3* and *.flac*), named using the following pattern :
 `%release artist% - %year% - %album title% - %disc number%%track number% - %artist% - %title%`.
 
 *NB:*
