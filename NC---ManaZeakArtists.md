@@ -1,13 +1,13 @@
 This article aim to explain how to properly organize your file, and how to tag them so you get the maximum experience in *ManaZeak*. Here is the table of content :
 
-- [Folder structure](folderStructure)
-- [File structure](fileStructure)
-- [File tagging](fileTagging)
-- [Full example](fullExample)
+- [Folder structure](#folder-structure)
+- [File structure](#file-structure)
+- [File tagging](#file-tagging)
+- [Full example](#full-example)
 
 ---
 
-### <a name="folderStructure"></a>Folder structure
+### Folder structure
 
 The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Indeed, some database information are directly taken from this structure, this is why a maximum attention is required when building library. Here are the common guidelines :
 
