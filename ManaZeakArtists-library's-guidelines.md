@@ -1,14 +1,14 @@
 
 ### Folder structure
 
-The folder structure is a central element that must be properly applied to embrasse the full capabilities of *ManaZeak*. Indeed, some database information are directly taken from this structure, this is why a maximum attention is required when building library. Here are the common guidelines :
+The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Indeed, some database information are directly taken from this structure, this is why a maximum attention is required when building library. Here are the common guidelines :
 
-- the *ManaZeakArtists* (*MzkA*) directory must be composed of sub-directories named after the release artists name (litteraly the artists that released the album). The release artist name case must be respected and all forbidden chars must be replaced with a spaced hyphen (i.e. ' **-** '). Guiding and trailing dots must be removed ;
-- each artist folder must be filled with sub-directories that are named after the artist's albums. Albums name must be title case (each word begins with a capital letter) and forbidden chars must be replaced with a spaced hyphen (i.e. ' **-** '). Trailing dots must be removed. Those albums must be named with the pattern `%year% - %album title%` ;
-- if an album contains from one to three tracks, the mention ' **- Single**' might appear at the end of the album name ;
-- if the album contains from 3 to 6 tracks, the mention ' **EP**' might appear at the end of the album name.
+- the *ManaZeakArtists* (*MzkA*) directory must be composed of sub-directories named after the release artists name (litteraly the artists that released the album). The release artist name case must be respected and all forbidden chars must be replaced with a spaced hyphen (*i.e.* ' **-** '). Guiding and trailing dots must be removed ;
+- each artist folder must be filled with sub-directories that are named after the artist's albums. Albums name must be title case (each word begins with a capital letter) and forbidden chars must be replaced with a spaced hyphen (*i.e.* ' **-** '). Trailing dots must be removed. Those albums must be named with the pattern `%year% - %album title%` ;
+- if an album contains from one to three tracks, the mention `- Single` might appear at the end of the album name ;
+- if the album contains from 3 to 6 tracks, the mention `EP` might appear at the end of the album name.
 
-Let's take an example we will fill through the *MzkA* convention. Here you can see a basic example with one artist and one album in it.
+Let's take an example we will fill following the *MzkA* convention. Here you can see a basic example with one artist and one album in it.
 
 ```
 + MzkA
@@ -32,7 +32,7 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 - quotes or double quotes are strictly forbidden in title (must be replaced with '**-**'), so are nested parenthesis* ;
 - if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and colon separated (**,** ).
 
-*If you are a regex master, mp to clear this parenthesis restriction..
+**If you are a regex master, mp to clear this parenthesis restriction..*
 
 ```
 + MzkA
@@ -45,7 +45,7 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 
 ### File tagging
 
-Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in ManaZeak. Before filling the tags, here is a description of each ID3 field used, and how to compose them :
+Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Before filling the tags, here is a description of each [ID3](https://en.wikipedia.org/wiki/ID3) field used, and how to compose them :
 
 | ID3 tag | Description | Syntax |
 | -------:| ----------- | ------ |
