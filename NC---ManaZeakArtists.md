@@ -1,5 +1,13 @@
+This article aim to explain how to properly organize your file, and how to tag them so you get the maximum experience in *ManaZeak*. Here is the table of content :
 
-### Folder structure
+- [Folder structure](folderStructure)
+- [File structure](fileStructure)
+- [File tagging](fileTagging)
+- [Full example](fullExample)
+
+---
+
+### <a name="folderStructure"></a>Folder structure
 
 The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Indeed, some database information are directly taken from this structure, this is why a maximum attention is required when building library. Here are the common guidelines :
 
@@ -16,7 +24,7 @@ Let's take an example we will fill following the *MzkA* convention. Here you can
 │  │--+ 1975 - T.N.T. - Single
 ```
 
-### File structure
+### <a name="fileStructure"></a>File structure
 
 Now that the library's skeleton is built, one has to fill it with files. Those can be both audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
 
@@ -43,7 +51,7 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 |  |--+ AC-DC.jpg
 ```
 
-### File tagging
+### <a name="fileTagging"></a>File tagging
 
 Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Before filling the tags, here is a description of each [ID3](https://en.wikipedia.org/wiki/ID3) field used, and how to compose them :
 
@@ -69,7 +77,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 
 The album art file (*1000x1000*) must be embedded in all audio file as the *Front cover*. Some other tags can be filled, such as BPM, Key, Lyrics, Comment, Genre, Style, Producer etc, but they need to be manually fetched from the internet.
 
-### Full example
+### <a name="fullExample"></a>Full example
 
 Let's admit the following, exagerated, *MzakA* library as example:
 
