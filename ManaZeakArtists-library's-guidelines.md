@@ -1,16 +1,14 @@
+
 ### Folder structure
 
-The folder structure is a central element that must be properly applied to embrasse the full capabilities of ManaZeak. Indeed, some database information are directly taken from this structure, this is why a maximum attention is required when building library.
+The folder structure is a central element that must be properly applied to embrasse the full capabilities of *ManaZeak*. Indeed, some database information are directly taken from this structure, this is why a maximum attention is required when building library. Here are the common guidelines :
 
-- The ManaZeakArtists (*MzkA*) directory must be composed of sub-directories named after the release artists name (litteraly the artists that released the album). The release artist name case must be respected and all forbidden chars must be replaced with a spaced hyphen (i.e. ' **-** '). Guiding and trailing dots must be removed.
+- the *ManaZeakArtists* (*MzkA*) directory must be composed of sub-directories named after the release artists name (litteraly the artists that released the album). The release artist name case must be respected and all forbidden chars must be replaced with a spaced hyphen (i.e. ' **-** '). Guiding and trailing dots must be removed ;
+- each artist folder must be filled with sub-directories that are named after the artist's albums. Albums name must be title case (each word begins with a capital letter) and forbidden chars must be replaced with a spaced hyphen (i.e. ' **-** '). Trailing dots must be removed. Those albums must be named with the pattern `%year% - %album title%` ;
+- if an album contains from one to three tracks, the mention ' **- Single**' might appear at the end of the album name ;
+- if the album contains from 3 to 6 tracks, the mention ' **EP**' might appear at the end of the album name.
 
-- Each artist folder must be filled with sub-directories that are named after the artist's albums. Albums name must be title case (each word begin with a capital letter) and forbidden chars must be replaced with a spaced hyphen (i.e. ' **-** '). Trailing dots must be removed. Those albums must be named with the following pattern: **%year% - %album title%**
-
-- If an album contains from one to three track, the mention ' **- Single**' must appear at the end of the album name.
-
-- If the album contains from 3 to 6 tracks, the mention ' **EP**' must appear at the end of the album name.
-
-Let's take an example we will fill through the **MzkA** convention. Here you can see a basic example with one artist and one album in it.
+Let's take an example we will fill through the *MzkA* convention. Here you can see a basic example with one artist and one album in it.
 
 ```
 + MzkA
@@ -20,19 +18,19 @@ Let's take an example we will fill through the **MzkA** convention. Here you can
 
 ### File structure
 
-Now that the library's skeleton is built, one has to fill it with files. Those can be both audio files (**.mp3** or **.flac**) or images (**.jpg** or **.png**).
+Now that the library's skeleton is built, one has to fill it with files. Those can be both audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
 
-- All artists folder must contain a *500x500* artist image (preferably **.jpg**, since they are embedded in tracks), named exactly after the artist folder, with the same naming restrictions, except for trailing dots.
-
-- All albums folder might contain a *1000x1000* album art (preferably **.jpg**, since they are embedded in tracks), named using the following pattern: **%release artist% - %year% - %album title% - Front**
-
-- All albums folder must contain supported audio files (**.mp3** and **.flac**), named using the following pattern: **%release artist% - %year% - %album title% - %disc number%%track number% - %artist% - %title%**
+- all artists folder must contain a *500x500* artist image (preferably *.jpg*, since they are embedded in tracks), named exactly after the artist folder, with the same naming restrictions, except for trailing dots ;
+- all albums folder might contain a *1000x1000* album art (preferably *.jpg*, since they are embedded in tracks), named using the following pattern : 
+`%release artist% - %year% - %album title% - Front` ;
+- all albums folder must contain supported audio files (*.mp3* and *.flac*), named using the following pattern: 
+`%release artist% - %year% - %album title% - %disc number%%track number% - %artist% - %title%`.
 
 *NB:*
-- The **%release artist%** must be the same as the artist folder name
-- If the title contains a featured artist/remix artist, the **%featuring%** or **%remixer%** must be retrieved from the **%title%**
-- Quotes or double quotes are strictly forbidden in title (must be replaced with `-`), so are parenthesis*
-- If **%release artist%**, **%artist%**, **%featuring%** or **%remixer%** is composed of more than one name, they must be alphabetically ordered and colon separated (**,** ).
+- the `%release artist%` must be the same as the artist folder name ;
+- if the title contains a featured artist/remix artist, the `%featuring%` or `%remixer%` must be retrieved from the `%title%` ;
+- quotes or double quotes are strictly forbidden in title (must be replaced with '**-**'), so are nested parenthesis* ;
+- if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and colon separated (**,** ).
 
 *If you are a regex master, mp to clear this parenthesis restriction..
 
@@ -41,32 +39,33 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 |--+ AC-DC
 │  │--+ 1975 - T.N.T. - Single
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC - T.N.T..flac
-|  |  |--+ AC-DC - 1975 - T.N.T. - Single.jpg
+|  |  |--+ AC-DC - 1975 - T.N.T. - Single - Front.jpg
 |  |--+ AC-DC.jpg
 ```
 
 ### File tagging
 
-Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in ManaZeak.
-Before filling the tags, here is a description of each ID3 field, and how to compose them:
+Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in ManaZeak. Before filling the tags, here is a description of each ID3 field used, and how to compose them :
 
-| ID3 tag | Description | Syntaxe |
-| -------:| ----------- | ------- |
-| **Title** | The track title, including feat and remix if any | **%title%** (feat. **%featuring%**\*) (**%remixer%**\* Remix)|
-| **Artist** | The artist that perform the track. The remixer artists if any | **%artist%**\* or **%remixer%**\* |
-| **Year** | The track release year | **%year%** |
-| **Album** | The track album title | **%album%** |
-| **Disc number** | The track disc number | **%disc number%** |
-| **Disc total** | The total disc count in the album | **%disc total%** |
-| **Track number** | The track number relative to the disc number | **%track number%** |
-| **Track total** | The total track number relative to the disc number | **%track total%** |
-| **Performer** | It contains both the track artist and the featuring artist if any | **%artist%**\* and **%featuring%**\* concatenation
-| **Composer** | It contains the track artist, with the artist real name in parenthesis if any | **%artist%** (**%artist real name%**\*\*) \* |
-| **Album artists** | Concatenation of track **%artist%** tag for every album track | **%album artists%**\* |
+| ID3 tag | Description | Syntax |
+| -------:| ----------- | ------ |
+| **Title** | The track title, including feat and remix if any | `%title%` (feat. `%featuring%`\*) (`%remixer%`\* Remix)|
+| **Artist** | The artist that performs the track. The remixer artists if any | `%artist%`\* or `%remixer%`\* |
+| **Year** | The track release year | `%year%` |
+| **Album** | The track album title | `%album%` |
+| **Disc number** | The track disc number | `%disc number%` |
+| **Disc total**\*\* | The total disc count in the album | `%total disc%` |
+| **Track number** | The track number relative to the disc number | `%track number%` |
+| **Track total**\*\* | The total track number in album | `%total track%` |
+| **Performer** | It contains both the track artist and the featuring artist if any | `%artist%`\* and `%featuring%`\* concatenation
+| **Composer** | It contains the track artist, with the artist real name in parenthesis if any | `%artist%` (`%artist real name%`\*\*\*) \* |
+| **Album artists** | Concatenation of track `%artist%` tag for every album tracks | `%album artists%`\* |
 
 \* If more than one artist, separate them alphabetically ordered, semi colon separated ('**;** ')
 
-\*\* If more than one real name, separate them alphabetically ordered, colon separated ('**,** ')
+\*\* Those tags doesn't exists in **.mp3** files : put the `%total disc` at the end of the `%disc number%`, separated with a `/`, and put the `%total track` at the end of the `%track number%`, separated with a `/`
+
+\*\*\* If more than one real name, separate them alphabetically ordered, colon separated ('**,** ')
 
 The album art file (*1000x1000*) must be embedded in all audio file as the *Front cover*. Some other tags can be filled, such as BPM, Key, Lyrics, Comment, Genre, Style, Producer etc, but they need to be manually fetched from the internet.
 
