@@ -2,7 +2,7 @@ ManaZeak app relies on a structured tree of folders to build its internal librar
 
 Because segmentation is key, ManaZeak as a whole should be composed of three main libraries: ManaZeakArtists, ManaZeakCompilations and ManaZeakMixes.
 
-- [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/ManaZeakArtists-library's-guidelines) must be exclusively composed of albums (LP, EP, Single) released by given artists ;
+- [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/NC---ManaZeakArtists) must be exclusively composed of albums (LP, EP, Single) released by given artists ;
 - ManaZeakCompilations must be exclusively composed of albums released by a given label (Compilation) ;
 - ManaZeakMixes must be exclusively composed of mixes performances.
 
