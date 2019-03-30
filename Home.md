@@ -7,7 +7,7 @@
 ## Administrators
 
 - [Naming convention](https://github.com/ManaZeak/ManaZeak/wiki/Naming-convention)
-  - [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/ManaZeakArtists-library's-guidelines)
+  - [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/NC---ManaZeakArtists)
 ## Developers
 
 - [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/User-Permissions)
