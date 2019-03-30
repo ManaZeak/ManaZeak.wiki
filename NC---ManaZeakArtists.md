@@ -55,19 +55,21 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 
 Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Before filling the tags, here is a description of each [ID3](https://en.wikipedia.org/wiki/ID3) field used, and how to compose them :
 
-| ID3 tag | Description | Syntax |
-| -------:| ----------- | ------ |
-| **Title** | The track title, including feat and remix if any | `%title%` (feat. `%featuring%`\*) (`%remixer%`\* Remix)|
-| **Artist** | The artist that performs the track. The remixer artists if any | `%artist%`\* or `%remixer%`\* |
-| **Year** | The track release year | `%year%` |
-| **Album** | The track album title | `%album%` |
-| **Disc number** | The track disc number | `%disc number%` |
-| **Disc total**\*\* | The total disc count in the album | `%total disc%` |
-| **Track number** | The track number relative to the disc number | `%track number%` |
-| **Track total**\*\* | The total track number in album | `%total track%` |
-| **Performer** | It contains both the track artist and the featuring artist if any | `%artist%`\* and `%featuring%`\* concatenation
-| **Composer** | It contains the track artist, with the artist real name in parenthesis if any | `%artist%` (`%artist real name%`\*\*\*) \* |
-| **Album artists** | Concatenation of track `%artist%` tag for every album tracks | `%album artists%`\* |
+| Vorbis | ID3 | Description | Syntax |
+|:------:| --- | ----------- | ------ |
+| `TITLE` | `TIT2` | `%title%` (feat. `%featuring%`\*) (`%remixer%`\* Remix) | The track title, including feat and remix if any |
+| `ARTIST` | `TPE1` | `%artist%`\* or `%remixer%`\* | The artist that performs the track. The remixer artists if any |
+| `DATE` | `TDRC` | `%year%` | The track release year |
+| `ALBUM` | `TALB` | `%album%` | The track album title |
+| `DISCUMBER` | `TPOS` | `%disc number%` | The track disc number |
+| `DISCTOTAL` | `TPOS`\*\* | `%total disc%` | The total disc count in the album |
+| `TRACKNUMBER` | `TRCK` | `%track number%` | The track number relative to the disc number |
+| `TRACKTOTAL` | `TRCK`\*\* | `%total track%` | The total track number in album |
+| `PERFORMER` | `TOPE` | `%artist%`\* and `%featuring%`\* concatenation | It contains both the track artist and the featuring artist if any |
+| `COMPOSER` | `TCOM` | `%artist%` (`%artist real name%`\*\*\*) \* | It contains the track artist, with the artist real name in parenthesis if any |
+| `ALBUMARTIST` | `TPE2` | `%album artists%`\* | Concatenation of track `%artist%` tag for every album tracks |
+| `PRODUCER` | `TPUB` | `%producer%`\* | The release's producer |
+| `LABEL` | `TCOP` | `%label%`\* | The release's label |
 
 \* If more than one artist, separate them alphabetically ordered, semi colon separated ('**;** ')
 
@@ -105,3 +107,5 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Performer** | AC-DC; Daniels; Jack|
 | **Composer** | Metallica (James); Yes (Andy, Ian) |
 | **Album artists** | AC-DC |
+| **Producer** | Bob Erzin |
+| **Label** | Atlantic Records |
