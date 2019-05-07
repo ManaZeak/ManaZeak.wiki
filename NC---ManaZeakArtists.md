@@ -67,7 +67,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `TRACKTOTAL` | `TRCK`\*\* | `%total track%` | The total track number in album |
 | `PERFORMER` | `TOPE` | `%artist%`\* and `%featuring%`\* concatenation | It contains both the track artist and the featuring artist if any |
 | `COMPOSER` | `TCOM` | `%artist%` (`%artist real name%`\*\*\*) \* | It contains the track artist, with the artist real name in parenthesis if any |
-| `ALBUMARTIST` | `TPE2` | `%album artists%`\* | Concatenation of track `%artist%` tag for every album tracks |
+| `ALBUMARTIST` | `TPE2` | `%album artist%`\* | The album %release artist% |
 | `PRODUCER` | `TPUB` | `%producer%`\* | The release's producer |
 | `LABEL` | `TCOP` | `%label%`\* | The release's label |
 
