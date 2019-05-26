@@ -78,7 +78,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 
 \*\*\* If more than one real name, separate them alphabetically ordered, colon separated ('**,** ')
 
-\*\*\*\* Use the NATO trigram notation for the country (see [https://en.wikipedia.org/wiki/List_of_NATO_country_codes](List of NATO country codes)
+\*\*\*\* Use the NATO trigram notation for the country (see [List of NATO country codes](https://en.wikipedia.org/wiki/List_of_NATO_country_codes))
 
 The album art file (*1000x1000*) must be embedded in all audio file as the *Front cover*. Some other tags can be filled, such as BPM, Key, Lyrics, Comment, Genre, Style, Producer etc, but they need to be manually fetched from the internet.
 
