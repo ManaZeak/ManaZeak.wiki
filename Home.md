@@ -6,6 +6,7 @@
 
 ## Administrators
 
+- [Script mzk.sh](https://github.com/ManaZeak/ManaZeak/wiki/Script-mzk.sh)
 - [Naming convention](https://github.com/ManaZeak/ManaZeak/wiki/Naming-convention)
   - [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/NC---ManaZeakArtists)
 ## Developers
