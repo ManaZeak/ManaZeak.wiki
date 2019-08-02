@@ -22,13 +22,13 @@ Let's take an example we will fill following the *MzkA* convention. Here you can
 + MzkA
 |--+ AC-DC
 │  │--+ 1975 - T.N.T. - Single
+|  |--+ 1976 - Highway To Hell EP
 ```
 
 ### File structure
 
 Now that the library's skeleton is built, one has to fill it with files. Those can be both audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
 
-- all artists folder must contain a *500x500* artist image (preferably *.jpg*, since they are embedded in tracks), named exactly after the artist folder, with the same naming restrictions, except for trailing dots ;
 - all albums folder might contain a *1000x1000* album art (preferably *.jpg*, since they are embedded in tracks), named using the following pattern :
 `%release artist% - %year% - %album title% - Front` ;
 - all albums folder must contain supported audio files (*.mp3* and *.flac*), named using the following pattern :
@@ -37,8 +37,8 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 *NB:*
 - the `%release artist%` must be the same as the artist folder name ;
 - if the title contains a featured artist/remix artist, the `%featuring%` or `%remixer%` must be retrieved from the `%title%` ;
-- quotes or double quotes are strictly forbidden in title (must be replaced with '**-**'), so are nested parenthesis* ;
-- if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and colon separated (**,** ).
+- quotes or double quotes are strictly forbidden in title (must be replaced with '-'), so are nested parenthesis* ;
+- if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and colon separated (**, ** ).
 
 **If you are a regex master, mp to clear this parenthesis restriction..*
 
@@ -48,7 +48,6 @@ Now that the library's skeleton is built, one has to fill it with files. Those c
 │  │--+ 1975 - T.N.T. - Single
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC - T.N.T..flac
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - Front.jpg
-|  |--+ AC-DC.jpg
 ```
 
 ### File tagging
@@ -90,12 +89,12 @@ Let's admit the following, exagerated, *MzakA* library as example:
 + MzkA
 |--+ AC-DC
 │  │--+ 2018 - New Remix - Single
-|  |  |--+ AC-DC - 2018 - New Remix - Single - 101 - Metallica, Yes - Through The Never (feat. Jack, Daniels) (AC-DC Remix).flac
+|  |  |--+ AC-DC - 2018 - New Remix - Single - 101 - Metallica, Yes - Through The Never (feat. Daniels, Jack) (AC-DC Remix).flac
 |  |  |--+ AC-DC - 2018 - New Remix - Single.jpg
 |  |--+ AC-DC.jpg
 ```
 
-In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Jack** and **Daniels** artists and the remixer name is **AC-DC**. Here are the suggested tags for this example track:
+In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Daniels** and **Jack** artists and the remixer name is **AC-DC**. The composer tag, the producer tag, the label tag and the language tag must be retrieven from the internet (or from your knowledge). Here are the suggested tags for this example track:
 
 | ID3 tag | Value |
 | -------:| ----- |
@@ -103,12 +102,13 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Artist** | AC-DC |
 | **Year** | 2018 |
 | **Album** | New Remix - Single |
+| **Album artists** | AC-DC |
 | **Disc number** | 1 |
 | **Disc total** | 1 |
 | **Track number** | 1 |
 | **Track total** | 1 |
 | **Performer** | AC-DC; Daniels; Jack|
 | **Composer** | Metallica (James); Yes (Andy, Ian) |
-| **Album artists** | AC-DC |
 | **Producer** | Bob Erzin |
 | **Label** | Atlantic Records |
+| **Language** | AUS |
