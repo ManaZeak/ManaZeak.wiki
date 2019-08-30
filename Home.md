@@ -11,4 +11,5 @@
   - [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/NC---ManaZeakArtists)
 ## Developers
 
+- [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/Color-convention)
 - [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/User-Permissions)
