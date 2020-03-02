@@ -16,7 +16,7 @@ The folder structure is a central element that must be properly applied to embra
 - if an album contains from one to three tracks, the mention `- Single` might appear at the end of the album name ;
 - if the album contains from 3 to 6 tracks, the mention `EP` might appear at the end of the album name.
 
-Let's take an example we will fill following the *MzkA* convention. Here you can see a basic example with one artist and one album in it.
+Let's take an example we will fill following the *MzkA* convention. Here you can see a basic example with one artist and two releases in it.
 
 ```
 + MzkA
@@ -83,18 +83,18 @@ The album art file (*1000x1000*) must be embedded in all audio file as the *Fron
 
 ### Full example
 
-Let's admit the following, exagerated, *MzakA* library as example:
+Let's admit the following, exagerated, *MzkA* library as example:
 
 ```
 + MzkA
 |--+ AC-DC
 │  │--+ 2018 - New Remix - Single
 |  |  |--+ AC-DC - 2018 - New Remix - Single - 101 - Metallica, Yes - Through The Never (feat. Daniels, Jack) (AC-DC Remix).flac
-|  |  |--+ AC-DC - 2018 - New Remix - Single.jpg
+|  |  |--+ AC-DC - 2018 - New Remix - Single - Front.jpg
 |  |--+ AC-DC.jpg
 ```
 
-In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Daniels** and **Jack** artists and the remixer name is **AC-DC**. The composer tag, the producer tag, the label tag and the language tag must be retrieven from the internet (or from your knowledge). Here are the suggested tags for this example track:
+In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Daniels** and **Jack** artists and the remixer name is **AC-DC**. The composer tag, the producer tag, the label tag, the genre tag and the language tag must be retrieved from the internet (or from your knowledge). Here are the suggested tags for this example track:
 
 | ID3 tag | Value |
 | -------:| ----- |
@@ -103,6 +103,7 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Year** | 2018 |
 | **Album** | New Remix - Single |
 | **Album artists** | AC-DC |
+| **Genres** | Dubstep; Hard Rock* |
 | **Disc number** | 1 |
 | **Disc total** | 1 |
 | **Track number** | 1 |
@@ -112,3 +113,5 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Producer** | Bob Erzin |
 | **Label** | Atlantic Records |
 | **Language** | AUS |
+
+\* Use one or several from the [supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/NC-Supported-genres-and-styles)
