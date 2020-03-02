@@ -1,5 +1,3 @@
-# Supported genres and styles list
-
 ManaZeak convention recommends to use one of the following 282 genres and styles to tags your files. These are determined from a study made on genre taxonomy ; this study should be someday published here and used in ManaZeak app, if you have any question about it, contact [arthur.beaulieu@manazeak.org](mailto:arthur.beaulieu@manazeak.org).
 
 ## Short list
