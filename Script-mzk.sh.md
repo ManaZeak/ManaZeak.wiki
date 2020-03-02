@@ -24,17 +24,23 @@ This command will remove docker container (it will not remove images, please do 
 ## `mzk.sh repy`
 Repy will restart the app container, while tailing its logs into the cmd output.
 
-## `mzk.sh sonar-scanner *your_api_token*`
-This command will perform a sonar-scanner on the repository to check its quality value.
+## `mzk.sh gen-translation`
+Generate the django translation template file (`.po`) so you can translate keys in HTML templates.
 
-## `mzk.sh test`
-This command will run the unit tests (front only so far).
+## `mzk.sh compile-translation`
+Compile `.po` files into `.mo` files to make translation active for django.
 
 ## `mzk.sh doc`
-Ths command will generate the JavaScript documentation (`jsDoc`) and will generate the Python documentation (`Doxygen`).
+Ths command will generate the JavaScript documentation (`jsDoc`) and will generate the Python documentation.(`Doxygen`).
 
 ## `mzk.sh cleandoc`
 This command will remove all existing documentation from the repository.
 
+## `mzk.sh test`
+This command will run the unit tests (front only so far).
+
 ## `gource`
 This command will display the repository gource (it require `gource` to be installed on your system).
+
+## `mzk.sh sonar-scanner *your_api_token*`
+This command will perform a sonar-scanner on the repository to check its quality value.
