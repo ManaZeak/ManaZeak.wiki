@@ -1,6 +1,6 @@
 ManaZeak convention recommends to use one of the following 282 genres and styles to tag your files. These are determined from a study made on genre taxonomy ; this study should be someday published here and used in ManaZeak app, if you have any question about it, contact [arthur.beaulieu@manazeak.org](mailto:arthur.beaulieu@manazeak.org).
 
-## Short list
+## Short version
 
 This short array version is made to be used anywhere you want, just copy paste and enjoy!
 
