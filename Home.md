@@ -13,5 +13,6 @@
 
 ## Developers
 
+- [Documentation](https://github.com/ManaZeak/ManaZeak/wiki/DV-Documentation)
 - [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/DV-Color-convention)
 - [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/DV-User-Permissions)
