@@ -10,7 +10,8 @@
 - [Naming convention](https://github.com/ManaZeak/ManaZeak/wiki/Naming-convention)
   - [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/NC---ManaZeakArtists)
   - [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/NC-Supported-genres-and-styles)
+
 ## Developers
 
-- [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/Color-convention)
-- [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/User-Permissions)
+- [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/DV-Color-convention)
+- [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/DV-User-Permissions)
