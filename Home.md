@@ -16,3 +16,4 @@
 - [Documentation](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-Documentation)
 - [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-Color-convention)
 - [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-User-Permissions)
+- [Application API](https://github.com/ManaZeak/ManaZeak/wiki/%[DEV]-Application-API)
