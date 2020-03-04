@@ -1,8 +1,8 @@
 ## Project [PRJ]
 
-- [Contributing to ManaZeak](https://github.com/Squadella/ManaZeak/wiki/[PRJ]-Contributing-to-ManaZeak)
-- [ManaZeak usage](https://github.com/Squadella/ManaZeak/wiki/[PRJ]-ManaZeak-usage)
-- [Troubleshooting](https://github.com/Squadella/ManaZeak/wiki/[PRJ]-Troubleshooting)
+- [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Contributing-to-ManaZeak)
+- [ManaZeak usage](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-ManaZeak-usage)
+- [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Troubleshooting)
 
 ## Administrators [ADM]
 
