@@ -3,4 +3,4 @@ We try the most to document the code so that any method or classe have no secret
 - Open [doc.manazeak.org](https://doc.manazeak.org/), the hosted documentation ;
 - Generate the documentation on your local repository*.
 
-\* To locally generate the documentation, use `mzk.sh doc`, then open `doc/index.html` in a web browser. In any case if you want to clear any existing doc, run `mzk.sh cleandoc`to remove both the frontend and backend documentation.
+\* To locally generate the documentation, use `mzk.sh doc`, then open `doc/index.html` in a web browser. In any case if you want to clear any existing documentation, run `mzk.sh cleandoc` to remove both the frontend and backend documentation.
