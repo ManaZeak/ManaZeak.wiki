@@ -38,7 +38,7 @@ Now that the library's skeleton is built, one has to fill it with files. These c
 - the `%release artist%` must be the same as the artist folder name ;
 - if the title contains a featured artist/remix artist, the `%featuring%` or `%remixer%` must be retrieved from the `%title%` ;
 - quotes or double quotes are strictly forbidden in title (must be replaced with '-'), so are nested parenthesis* ;
-- if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and colon separated (**, ** ).
+- if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and comma separated (**, ** ).
 
 **If you are a regex master, mp to clear this parenthesis restriction..*
 
@@ -71,11 +71,11 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `LABEL` | `TCOP` | `%label%`\* | The release's label |
 | `LANGUAGE` | `TLAN` | `%country%`\* | The album artist origin\*\*\*\* |
 
-\* If more than one artist, separate them alphabetically ordered, semi colon separated ('**;** ')
+\* If more than one artist, separate them alphabetically ordered, semicolon separated ('**;** ')
 
 \*\* Those tags doesn't exists in **.mp3** files : put the `%total disc%` at the end of the `%disc number%`, separated with a `/`, and put the `%total track` at the end of the `%track number%`, separated with a `/`
 
-\*\*\* If more than one real name, separate them alphabetically ordered, colon separated ('**,** ')
+\*\*\* If more than one real name, separate them alphabetically ordered, comma separated ('**,** ')
 
 \*\*\*\* Use the NATO trigram notation for the country (see [List of NATO country codes](https://en.wikipedia.org/wiki/List_of_NATO_country_codes))
 
