@@ -70,6 +70,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `PRODUCER` | `TPUB` | `%producer%`\* | The release's producer |
 | `LABEL` | `TCOP` | `%label%`\* | The release's label |
 | `LANGUAGE` | `TLAN` | `%country%`\* | The album artist origin\*\*\*\* |
+| `COMPILATION` | `TCMP` | `%compilation%` | The release type\*\*\*\*\* |
 
 \* If more than one artist, separate them alphabetically ordered, semicolon separated ('**;** ')
 
@@ -78,6 +79,8 @@ Images metadata do not require a specific tagging process. Audio file in the con
 \*\*\* If more than one real name, separate them alphabetically ordered, comma separated ('**,** ')
 
 \*\*\*\* Use the NATO trigram notation for the country (see [List of NATO country codes](https://en.wikipedia.org/wiki/List_of_NATO_country_codes))
+
+\*\*\*\*\* The compilation tag must be set to 0 if the album track is from a regular release (Single, EP, LP), must be set to 1 if the release contains various artists, and finally set to 2 if the track is a mix
 
 The album art file (*1000x1000*) must be embedded in all audio file as the *Front cover*. Some other tags can be filled, such as BPM, Key, Lyrics, Comment, Genre, Style, Producer etc, but they need to be manually fetched from the internet.
 
@@ -94,7 +97,7 @@ Let's admit the following, exagerated, *MzkA* library as example:
 |  |--+ AC-DC.jpg
 ```
 
-In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Daniels** and **Jack** artists and the remixer name is **AC-DC**. The composer tag, the producer tag, the label tag, the genre tag and the language tag must be retrieved from the internet (or from your knowledge). Here are the suggested tags for this example track:
+In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Daniels** and **Jack** artists and the remixer name is **AC-DC**. The composer tag, the producer tag, the label tag, the genre tag, the language tag and the compilation tag must be retrieved from the internet (or from your knowledge). Here are the suggested tags for this example track:
 
 | ID3 tag | Value |
 | -------:| ----- |
@@ -113,5 +116,6 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Producer** | Bob Erzin |
 | **Label** | Atlantic Records |
 | **Language** | AUS |
+| **Compilation** | 0 |
 
 \* Use one or several from the [supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/NC-Supported-genres-and-styles)
