@@ -80,7 +80,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 
 \*\*\*\* Use the NATO trigram notation for the country (see [List of NATO country codes](https://en.wikipedia.org/wiki/List_of_NATO_country_codes))
 
-\*\*\*\*\* The compilation tag must be set to 0 if the album track is from a regular release (Single, EP, LP), must be set to 1 if the release contains various artists, and finally set to 2 if the track is a mix
+\*\*\*\*\* The compilation tag must be set to 0 if the album track is from a regular release (Single, EP, LP), must be set to 1 if the release contains various artists, set to 2 if the track is a live and finally set to 3 if release is a mix.
 
 The album art file (*1000x1000*) must be embedded in all audio file as the *Front cover*. Some other tags can be filled, such as BPM, Key, Lyrics, Comment, Genre, Style, Producer etc, but they need to be manually fetched from the internet.
 
