@@ -39,7 +39,10 @@ This command will remove all existing documentation from the repository.
 ## `mzk.sh test`
 This command will run the unit tests (front only so far).
 
-## `gource`
+## `mzk.sh plugin [install/uninstall/update] <plugin-name>`
+Manage a given plugin on the ManaZeak instance. See [plugin entry](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Plugins) for further information and the list of supported plugins.
+
+## `mzk.sh gource`
 This command will display the repository gource (it require `gource` to be installed on your system).
 
 ## `mzk.sh sonar-scanner *your_api_token*`
