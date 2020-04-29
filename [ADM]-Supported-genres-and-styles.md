@@ -37,6 +37,7 @@ This short array version is made to be used anywhere you want, just copy paste a
 - Blues Rock ;
 - Boogaloo ;
 - Boogie Rock ;
+- Boom Bap ;
 - Bossa Nova ;
 - Bounce ;
 - Breakbeat ;
