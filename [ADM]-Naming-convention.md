@@ -127,3 +127,4 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Language** | AUS |
 | **Release date** | 2018-04-20 |
 | **Compilation** | 0 |
+| **Cover** | AC-DC - 2018 - New Remix - Single - Front.jpg |
