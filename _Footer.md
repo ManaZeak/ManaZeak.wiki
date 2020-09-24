@@ -1,1 +1,1 @@
-[ManaZeak](manazeak.github.io/)
+[ManaZeak](https://manazeak.github.io/)
