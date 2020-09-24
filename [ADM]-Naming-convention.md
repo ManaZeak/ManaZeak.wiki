@@ -7,7 +7,7 @@ This article aims to explain how to properly organize your files, and how to tag
 
 ---
 
-### Folder structure
+## Folder structure
 
 The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. This is because some database information are directly inferred from this structure, which is why building the library requires extreme care. Here are the common guidelines :
 
@@ -29,7 +29,7 @@ Here is a basic example of a properly formed directory structure following this 
 ...
 ```
 
-### File structure
+## File structure
 
 Now that the library's skeleton is built, one has to fill it with audio files. These can be either audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
 
@@ -56,7 +56,7 @@ Here is an example of properly named files, following this naming convention (th
 ...
 ```
 
-### File tagging
+## File tagging
 
 Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Before filling the tags, here is a description of each [ID3](https://en.wikipedia.org/wiki/ID3) field used, and how to compose them :
 
@@ -94,7 +94,7 @@ The album art file (*1000x1000*) must be embedded in all audio file as the *Fron
 
 ---
 
-### Full example
+## Full example
 
 Let's admit the following, exagerated, *MyLib* library as example:
 
