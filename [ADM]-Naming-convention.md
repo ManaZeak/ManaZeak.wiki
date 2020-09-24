@@ -74,6 +74,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `TRACKNUMBER` | `TRCK` | `%track number%` | The track number relative to the disc number |
 | `TRACKTOTAL` | `TRCK`\*\* | `%total track%` | The total track number in album |
 | `PERFORMER` | `TOPE` | `%artist%`\* and `%featuring%`\* concatenation | It contains both the track artist and the featuring artist if any |
+| `GENRE` | `TCON` | Any [supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/NC-Supported-genres-and-styles), `;` separated |
 | `COMPOSER` | `TCOM` | `%artist%` (`%artist real name%`\*\*\*) \* | It contains the track artist, with the artist real name in parenthesis if any |
 | `ALBUMARTIST` | `TPE2` | `%album artist%`\* | The album %release artist% |
 | `PRODUCER` | `TPUB` | `%producer%`\* | The release's producer |
@@ -118,7 +119,7 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Year** | 2018 |
 | **Album** | New Remix - Single |
 | **Album artists** | AC-DC |
-| **Genres** | Dubstep; Hard Rock* |
+| **Genres** | Dubstep; Hard Rock |
 | **Disc number** | 1 |
 | **Disc total** | 1 |
 | **Track number** | 1 |
@@ -130,5 +131,3 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Language** | AUS |
 | **Release date** | 2018-04-20 |
 | **Compilation** | 0 |
-
-\* Use one or several from the [supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/NC-Supported-genres-and-styles)
