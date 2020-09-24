@@ -1,5 +1,124 @@
-ManaZeak app relies on a structured tree of folders to build its internal libraries. You can of course set them the way you want, however, we recommend the following guidelines to ensure the best experience in ManaZeak.
+This article aims to explain how to properly organize your files, and how to tag them so you get the most out of *ManaZeak*. Here is the table of contents :
 
-- [ManaZeakArtists](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-ManaZeakArtists) must be exclusively composed of albums (LP, EP, Single) released by given artists, or a given record label ;
+- [Folder structure](#folder-structure)
+- [File structure](#file-structure)
+- [File tagging](#file-tagging)
+- [Full example](#full-example)
 
-It rely on a given folder structure and file naming convention that is detailed in the associated wiki articles. The more you stick to this convention, the more ManaZeak will retrieve information about your tracks.
+---
+
+### Folder structure
+
+The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. This is because some database information is directly inferred from this structure, which is why building the library requires extreme care. Here are the common guidelines :
+
+- the *ManaZeakArtists* (*MzkA*) directory must be composed of sub-directories named after the release artists name (literally the artists that released the album). The release artist name case must be respected and all forbidden characters must be replaced with a spaced hyphen (*i.e.* ' **-** '). Preceding and trailing dots must be removed ;
+- each artist folder must be filled with sub-directories that are named after the artist's albums. Album names must be title case (each word begins with a capital letter) and forbidden characters must be replaced with a spaced hyphen (*i.e.* ' **-** '). Trailing dots must be removed. Those albums must be named with the pattern `%year% - %album title%` ;
+- if an album contains between one and three tracks, the mention ` - Single` might appear at the end of the album name ;
+- if the album contains between 3 and 6 tracks, the mention `EP` might appear at the end of the album name.
+
+Here is a basic example of a properly formed directory structure following the *MzkA* convention, with one artist and two releases.
+
+```
++ MzkA
+|--+ AC-DC
+│  │--+ 1975 - T.N.T. - Single
+|  |--+ 1976 - Highway To Hell EP
+```
+
+### File structure
+
+Now that the library's skeleton is built, one has to fill it with files. These can be either audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
+
+- all albums folders may contain a *1000x1000* album art (preferably *.jpg*, since they are then embedded in tracks), named using the following pattern :
+`%release artist% - %year% - %album title% - Front` ;
+- all album folders must contain supported audio files (*.mp3* and *.flac*), named using the following pattern :
+`%release artist% - %year% - %album title% - %disc number%%track number% - %artist% - %title%`.
+
+*NB:*
+- the `%release artist%` must be the same as the artist folder name ;
+- if the title contains a featured artist/remix artist, the `%featuring%` or `%remixer%` must be retrieved from the `%title%` ;
+- quotes or double quotes are strictly forbidden in title (must be replaced with '-'), so are nested parenthesis* ;
+- if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and comma separated (**, ** ).
+
+**If you are a regex master, mp to clear this parenthesis restriction..*
+
+```
++ MzkA
+|--+ AC-DC
+│  │--+ 1975 - T.N.T. - Single
+|  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC - T.N.T..flac
+|  |  |--+ AC-DC - 1975 - T.N.T. - Single - Front.jpg
+```
+
+### File tagging
+
+Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Before filling the tags, here is a description of each [ID3](https://en.wikipedia.org/wiki/ID3) field used, and how to compose them :
+
+| Vorbis | ID3 | Description | Syntax |
+|:------:| --- | ----------- | ------ |
+| `TITLE` | `TIT2` | `%title%` (feat. `%featuring%`\*) (`%remixer%`\* Remix) | The track title, including feat and remix if any |
+| `ARTIST` | `TPE1` | `%artist%`\* or `%remixer%`\* | The artist that performs the track. The remixer artists if any |
+| `DATE` | `TDRC` | `%year%` | The track release year |
+| `ALBUM` | `TALB` | `%album%` | The track album title |
+| `DISCUMBER` | `TPOS` | `%disc number%` | The track disc number |
+| `DISCTOTAL` | `TPOS`\*\* | `%total disc%` | The total disc count in the album |
+| `TRACKNUMBER` | `TRCK` | `%track number%` | The track number relative to the disc number |
+| `TRACKTOTAL` | `TRCK`\*\* | `%total track%` | The total track number in album |
+| `PERFORMER` | `TOPE` | `%artist%`\* and `%featuring%`\* concatenation | It contains both the track artist and the featuring artist if any |
+| `COMPOSER` | `TCOM` | `%artist%` (`%artist real name%`\*\*\*) \* | It contains the track artist, with the artist real name in parenthesis if any |
+| `ALBUMARTIST` | `TPE2` | `%album artist%`\* | The album %release artist% |
+| `PRODUCER` | `TPUB` | `%producer%`\* | The release's producer |
+| `LABEL` | `TCOP` | `%label%`\* | The release's label |
+| `LANGUAGE` | `TLAN` | `%country%`\* | The album artist origin\*\*\*\* |
+| `COMPILATION` | `TCMP` | `%compilation%` | The release type\*\*\*\*\* |
+
+\* If more than one artist, separate them alphabetically ordered, semicolon separated ('**;** ')
+
+\*\* Those tags doesn't exists in **.mp3** files : put the `%total disc%` at the end of the `%disc number%`, separated with a `/`, and put the `%total track` at the end of the `%track number%`, separated with a `/`
+
+\*\*\* If more than one real name, separate them alphabetically ordered, comma separated ('**,** ')
+
+\*\*\*\* Use the NATO trigram notation for the country (see [List of NATO country codes](https://en.wikipedia.org/wiki/List_of_NATO_country_codes))
+
+\*\*\*\*\* The compilation tag must be set to 0 if the album track is from a regular release (Single, EP, LP), must be set to 1 if the release contains various artists, set to 2 if the track is a live and finally set to 3 if release is a mix.
+
+The album art file (*1000x1000*) must be embedded in all audio file as the *Front cover*. Some other tags can be filled, such as BPM, Key, Lyrics, Comment, Genre, Style, Producer etc, but they need to be manually fetched from the internet.
+
+---
+
+### Full example
+
+Let's admit the following, exagerated, *MzkA* library as example:
+
+```
++ MzkA
+|--+ AC-DC
+│  │--+ 2018 - New Remix - Single
+|  |  |--+ AC-DC - 2018 - New Remix - Single - 101 - Metallica, Yes - Through The Never (feat. Daniels, Jack) (AC-DC Remix).flac
+|  |  |--+ AC-DC - 2018 - New Remix - Single - Front.jpg
+|  |--+ AC-DC.jpg
+```
+
+In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Daniels** and **Jack** artists and the remixer name is **AC-DC**. The composer tag, the producer tag, the label tag, the genre tag, the language tag, the release date tag and the compilation tag must be retrieved from the internet (or from your knowledge). Here are the suggested tags for this example track:
+
+| ID3 tag | Value |
+| -------:| ----- |
+| **Title** | Through The Never (feat. Jack, Daniels) (AC-DC Remix) |
+| **Artist** | AC-DC |
+| **Year** | 2018 |
+| **Album** | New Remix - Single |
+| **Album artists** | AC-DC |
+| **Genres** | Dubstep; Hard Rock* |
+| **Disc number** | 1 |
+| **Disc total** | 1 |
+| **Track number** | 1 |
+| **Track total** | 1 |
+| **Performer** | AC-DC; Daniels; Jack|
+| **Composer** | Metallica (James); Yes (Andy, Ian) |
+| **Producer** | Bob Erzin |
+| **Label** | Atlantic Records |
+| **Language** | AUS |
+| **Release date** | 2018-04-20 |
+| **Compilation** | 0 |
+
+\* Use one or several from the [supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/NC-Supported-genres-and-styles)
