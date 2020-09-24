@@ -46,6 +46,7 @@ Now that the library's skeleton is built, one has to fill it with audio files. T
 
 **If you are a regex master, mp to clear this parenthesis restriction..*
 
+Here is an example of properly named files, following this naming convention (this fictional case covers all the convention).
 ```
 + MzkA
 |--+ AC-DC
