@@ -13,8 +13,9 @@ The folder structure is a central element that must be properly applied to embra
 
 - the main directory (the one that will hold audio files) must be composed of sub-directories named after the release artists name (literally the artists that released the album). The release artist name case must be respected and all forbidden characters must be replaced with a spaced hyphen (*i.e.* ' **-** '). Preceding and trailing dots must be removed for the release artist folder ;
 - each artist folder must be filled with sub-directories that are named after the artist's albums. Album names must be title case (each word begins with a capital letter) and forbidden characters must be replaced with an hyphen (*i.e.* '**-**'). Trailing dots must be removed. Those albums must be named with the pattern `%year% - %album title%` ;
-- if an album contains between one and three tracks, the mention ` - Single` might appear at the end of the album name ;
-- if the album contains between 3 and 6 tracks, the mention `EP` might appear at the end of the album name.
+- if an album contains between one to three tracks, the mention ` - Single` might* appear at the end of the album name ;
+- if the album contains between 3 to 6 tracks, the mention ` EP` might* appear at the end of the album name.
+*It must be suffixed only if the artist hasn't specified the release type. Otherwise, consider the original release type and ignore the two previous bullet points.
 
 Here is a basic example of a properly formed directory structure following the *MzkA* convention, with one artist and two releases.
 
