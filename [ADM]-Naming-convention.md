@@ -17,7 +17,7 @@ The folder structure is a central element that must be properly applied to embra
 - if the album contains between 3 to 6 tracks, the mention ` EP` might* appear at the end of the album name.
 *It must be suffixed only if the artist hasn't specified the release type. Otherwise, consider the original release type and ignore the two previous bullet points.
 
-Here is a basic example of a properly formed directory structure following the *MzkA* convention, with one artist and two releases.
+Here is a basic example of a properly formed directory structure following this naming convention.
 
 ```
 + MyLib
@@ -31,11 +31,11 @@ Here is a basic example of a properly formed directory structure following the *
 
 ### File structure
 
-Now that the library's skeleton is built, one has to fill it with files. These can be either audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
+Now that the library's skeleton is built, one has to fill it with audio files. These can be either audio files (*.mp3* or *.flac*) or images (*.jpg* or *.png*) :
 
 - all albums folders may contain a *1000x1000* album art (preferably *.jpg*, since they are then embedded in tracks), named using the following pattern :
 `%release artist% - %year% - %album title% - Front` ;
-- all album folders must contain supported audio files (*.mp3* and *.flac*), named using the following pattern :
+- all album folders must contain supported audio files (*.mp3* or *.flac*), named using the following pattern :
 `%release artist% - %year% - %album title% - %disc number%%track number% - %artist% - %title%`.
 
 *NB:*
@@ -52,6 +52,11 @@ Now that the library's skeleton is built, one has to fill it with files. These c
 │  │--+ 1975 - T.N.T. - Single
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC - T.N.T..flac
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - Front.jpg
+|  + Teminite
+|  |  + 2019 - Space Invaders (Remixes) EP
+|  |  |--+ Teminite - 2019 - Space Invaders (Remixes) EP - 101 - MDK, Teminite - Space Invaders (feat. You) (EH!DE, Me Remix)
+|  |  |--+ Teminite - 2019 - Space Invaders (Remixes) EP - Front.jpg
+...
 ```
 
 ### File tagging
@@ -74,7 +79,8 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `PRODUCER` | `TPUB` | `%producer%`\* | The release's producer |
 | `LABEL` | `TCOP` | `%label%`\* | The release's label |
 | `LANGUAGE` | `TLAN` | `%country%`\* | The album artist origin\*\*\*\* |
-| `COMPILATION` | `TCMP` | `%compilation%` | The release type\*\*\*\*\* |
+| `COMPILATION` | `TCMP` | `%compilation%` | The compilation type\*\*\*\*\* |
+| `RELEASEDATE` | `TDOR` | `%release date%` | The release date |
 
 \* If more than one artist, separate them alphabetically ordered, semicolon separated ('**;** ')
 
