@@ -50,12 +50,8 @@ Now that the library's skeleton is built, one has to fill it with audio files. T
 + MzkA
 |--+ AC-DC
 │  │--+ 1975 - T.N.T. - Single
-|  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC - T.N.T..flac
+|  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC, Metallica - T.N.T. (feat. M, Nuno Bettencourt) (2Pac, Tao H Remix).flac
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - Front.jpg
-|  + Teminite
-|  |  + 2019 - Space Invaders (Remixes) EP
-|  |  |--+ Teminite - 2019 - Space Invaders (Remixes) EP - 101 - MDK, Teminite - Space Invaders (feat. You) (EH!DE, Me Remix)
-|  |  |--+ Teminite - 2019 - Space Invaders (Remixes) EP - Front.jpg
 ...
 ```
 
@@ -99,10 +95,10 @@ The album art file (*1000x1000*) must be embedded in all audio file as the *Fron
 
 ### Full example
 
-Let's admit the following, exagerated, *MzkA* library as example:
+Let's admit the following, exagerated, *MyLib* library as example:
 
 ```
-+ MzkA
++ MyLib
 |--+ AC-DC
 │  │--+ 2018 - New Remix - Single
 |  |  |--+ AC-DC - 2018 - New Remix - Single - 101 - Metallica, Yes - Through The Never (feat. Daniels, Jack) (AC-DC Remix).flac
