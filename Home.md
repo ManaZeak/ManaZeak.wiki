@@ -6,10 +6,10 @@
 
 ## Administrators [ADM]
 
-- [Script mzk.sh](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Script-mzk.sh)
-- [Plugin management](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Plugins)
 - [Naming convention](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Naming-convention)
 - [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Supported-genres-and-styles)
+- [Script mzk.sh](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Script-mzk.sh)
+- [Plugin management](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Plugins)
 
 ## Developers [DEV]
 
