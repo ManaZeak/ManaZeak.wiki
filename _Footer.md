@@ -1,1 +1,0 @@
-[ManaZeak](https://manazeak.github.io/)
