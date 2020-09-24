@@ -20,10 +20,13 @@ The folder structure is a central element that must be properly applied to embra
 Here is a basic example of a properly formed directory structure following the *MzkA* convention, with one artist and two releases.
 
 ```
-+ MzkA
++ MyLib
 |--+ AC-DC
 │  │--+ 1975 - T.N.T. - Single
 |  |--+ 1976 - Highway To Hell EP
+|--+ Metallica
+|  |--+ 1982 - Kill'Em All
+...
 ```
 
 ### File structure
