@@ -48,7 +48,7 @@ Now that the library's skeleton is built, one has to fill it with audio files. T
 
 Here is an example of properly named files, following this naming convention (this fictional case covers all the convention).
 ```
-+ MzkA
++ MyLib
 |--+ AC-DC
 │  │--+ 1975 - T.N.T. - Single
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC, Metallica - T.N.T. (feat. M, Nuno Bettencourt) (2Pac, Tao H Remix).flac
