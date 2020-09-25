@@ -1,0 +1,1 @@
+Get me back to [wiki's homepage](https://github.com/ManaZeak/ManaZeak/wiki)
