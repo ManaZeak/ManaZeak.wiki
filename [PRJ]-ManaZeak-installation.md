@@ -20,7 +20,7 @@ Duplicate the `.env.example` file into an `.env` file that you then modify:
 
 - `DB_DATA`, the path where to store the ManaZeak database files
 - `DB_PASSWORD`, the database root password
-- `LIBRARY_PATH`, the path to the audio files (see the [naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Naming-convention)
+- `LIBRARY_PATH`, the path to the audio files (see the [naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Naming-convention))
 - `RESOURCES_PATH`, the path which lead to artists profile pics, genre images and label logos
 - `BACK_TARGET`, the backend app target, let it be `app`
 
