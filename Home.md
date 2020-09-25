@@ -3,7 +3,7 @@ Welcome to the ManaZeak wiki, which contains some reading for administrators, de
 ## Project [PRJ]
 
 - [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Contributing-to-ManaZeak)
-- [ManaZeak usage](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-ManaZeak-usage)
+- [ManaZeak usage](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-ManaZeak-installation)
 - [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Troubleshooting)
 
 ## Administrators [ADM]
