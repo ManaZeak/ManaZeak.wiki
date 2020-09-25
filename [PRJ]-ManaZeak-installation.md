@@ -1,36 +1,48 @@
-ManaZeak shall be installed on a Linux distribution with the following packages installed (refer to your distribution package manager for installation):
+*Disclaimer*: This project has been developped on Linux systems ; we strongly recommend to use a linux operating system for an easy installation, either for development or production. On production environment, it is recommended to use a Debian distribution for better stability.
 
-``docker``
-``docker-compose``
-``npm``
+Ensure the following packages are installed on the system (refer to your distribution package manager):
 
-Once dependencies requirements are met, ensure you have properly added your user to the docker group, then clone the project to your machine and init the ManaZeak app:
+- ``docker``
+- ``docker-compose``
+- ``npm``
 
-``sudo usermod -aG docker $USER``
+Once package dependencies are installed, add your user to the docker group:
 
-``git clone https://github.com/Squadella/ManaZeak``
+``# sudo usermod -aG docker $USER``
 
-``cd ManaZeak``
+# ManaZeak up and running
 
-To make ManaZeak work, it need two absolute path, leading respectively to :
+Clone the source code repository:
 
-- the database path, where the database will be held ;
-- the path to your musical library ;
+``$ git clone https://github.com/ManaZeak/ManaZeak && cd ManaZeak/``
 
-``./mzk.sh init``
+Duplicate the `.env.example` file into an `.env` file that you then modify:
 
-This will prompt you a wizard, to fill the previously listed pathes. When done, you might use the following command to build the docker containers and install the required dependancies (might take a while depending on your internet connection speed) :
+- `DB_DATA`, the path where to store the ManaZeak database files
+- `DB_PASSWORD`, the database root password
+- `LIBRARY_PATH`, the path to the audio files (see the [naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Naming-convention)
+- `RESOURCES_PATH`, the path which lead to artists profile pics, genre images and label logos
+- `BACK_TARGET`, the backend app target, let it be `app`
 
-``./mzk.sh build ``
+Save the edited `.env` file and build the app:
 
-When all is clear, you can run the app:
+``$ docker-compose build``
+``$ docker-compose up -d``
 
-``./mzk.sh dev`` or ``./mkz.sh prod``
+At this point, you can check the state of all the docker containers using `$ docker ps -a`. If all containers are up and running, the last thing to do is to build the frontend assets, using:
 
-Finally, if everything is OK with [Docker](https://github.com/docker) and with [Webpack](https://github.com/webpack/webpack), grab a browser and go to [127.0.0.1/](127.0.0.1/). If you want further details about the ```.mzk.sh``` script, you can check the [wiki entry](https://github.com/ManaZeak/ManaZeak/wiki/Script-mzk.sh) that gives details about each available command from this script.
+``$ npm run dev``
 
-The first user that will sign in into the app will be the app administrator. When the first user log in ManaZeak, he will be ask to create a library. 
+or
 
-When declaring your libraries, prefix your path with ```/library/``` since ``/library/`` is equal to the path you gave in the ``./mzk.sh init`` wizard. Those declared libraries will be declared for every user in the app.
+``npm run prod``
 
-However, if not everything went as expected, you might check the [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/Troubleshooting) entry to get some help.
+Finally, if everything is OK with [Docker](https://github.com/docker) and with [Webpack](https://github.com/webpack/webpack), grab a browser and go to [127.0.0.1/](127.0.0.1/)
+
+By default, the root user of this instance is `JESUS`, with `JESUS` as a password*.
+
+*Changing this password on a production environment may be a good idea.
+
+# [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/Troubleshooting)
+
+See associated wiki entry.
