@@ -1,3 +1,5 @@
+Welcome to the ManaZeak wiki, which contains some reading for administrators, developper, or simply music lover, related to ManaZeak!
+
 ## Project [PRJ]
 
 - [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Contributing-to-ManaZeak)
