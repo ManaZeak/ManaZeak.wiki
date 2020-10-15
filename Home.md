@@ -8,7 +8,7 @@ Welcome to the ManaZeak wiki, which contains some reading for administrators, de
 
 ## Administrators [ADM]
 
-- [Naming convention](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Naming-convention)
+- [Audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Naming-convention)
 - [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Supported-genres-and-styles)
 - [Script mzk.sh](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Script-mzk.sh)
 - [Plugin management](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Plugins)
