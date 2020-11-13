@@ -9,7 +9,7 @@ This article aims to explain how to properly organize your files, and how to tag
 
 The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. This is because some database information are directly inferred from this structure, which is why building the library requires extreme care. Here are the common guidelines :
 
-- the main directory (the one that will hold audio files) must be composed of sub-directories named after the release artists name (literally the artists that released the album). The release artist name case must be respected and all forbidden characters must be replaced with a spaced hyphen (*i.e.* ' **-** '). Preceding and trailing dots must be removed for the release artist folder ;
+- the main directory (the one that will hold audio files) must be composed of sub-directories named after the release artists name (literally the artists that released the album). The release artist name case must be respected and all forbidden characters must be replaced with a hyphen (*i.e.* '**-**'). Preceding and trailing dots must be removed for the release artist folder ;
 - each artist folder must be filled with sub-directories that are named after the artist's albums. Album names must be title case (each word begins with a capital letter) and forbidden characters must be replaced with an hyphen (*i.e.* '**-**'). Trailing dots must be removed. Those albums must be named with the pattern `%year% - %album title%` ;
 - if an album contains between one to three tracks, the mention ` - Single` might* appear at the end of the album name ;
 - if the album contains between 3 to 6 tracks, the mention ` EP` might* appear at the end of the album name.
@@ -42,7 +42,7 @@ Now that the library's skeleton is built, one has to fill it with audio files. T
 - quotes or double quotes are strictly forbidden in title (must be replaced with '-'), so are nested parenthesis* ;
 - if `%release artist%`, `%artist%`, `%featuring%` or `%remixer%` is composed of more than one name, they must be alphabetically ordered and comma separated (**, ** ).
 
-**If you are a regex master, mp to clear this parenthesis restriction..*
+**If you are a regex master, mp to clear this parenthesis restriction.*
 
 Here is an example of properly named files, following this naming convention (this fictional case covers all the convention).
 ```
