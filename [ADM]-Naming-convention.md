@@ -9,8 +9,8 @@ This article aims to explain how to properly organize your files, and how to tag
 
 The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. This is because some database information are directly inferred from this structure, which is why building the library requires extreme care. Here are the common guidelines :
 
-- the main directory (the one that will hold audio files) must be composed of sub-directories named after the release artists name (literally the artists that released the album). The release artist name case must be respected and all forbidden characters must be replaced with a hyphen (*i.e.* '**-**'). Preceding and trailing dots must be removed for the release artist folder ;
-- each artist folder must be filled with sub-directories that are named after the artist's albums. Album names must be title case (each word begins with a capital letter) and forbidden characters must be replaced with an hyphen (*i.e.* '**-**'). Trailing dots must be removed. Those albums must be named with the pattern `%year% - %album title%` ;
+- the main directory (the one that will hold audio files) must be composed of sub-directories named after the release artists name (literally the artists that released the albums). The release artist name case must be respected and all forbidden characters must be replaced with a hyphen (*i.e.* '**-**'). Preceding and trailing dots must be removed for the release artist folder ;
+- each artist folder must be filled with sub-directories that are named after the artist's albums. Album names must be title case (each word begins with a capital letter) and forbidden characters must be replaced with an hyphen (*i.e.* '**-**'). Trailing dots must be removed. Those albums must be named with the pattern `%release dat% - %album title%` ;
 - if an album contains between one to three tracks, the mention ` - Single` might* appear at the end of the album name ;
 - if the album contains between 3 to 6 tracks, the mention ` EP` might* appear at the end of the album name.
 *It must be suffixed only if the artist hasn't specified the release type. Otherwise, consider the original release type and ignore the two previous bullet points.
@@ -20,10 +20,10 @@ Here is a basic example of a properly formed directory structure following this 
 ```
 + MyLib
 |--+ AC-DC
-│  │--+ 1975 - T.N.T. - Single
-|  |--+ 1976 - Highway To Hell EP
+│  │--+ 1975-04-16 - T.N.T. - Single
+|  |--+ 1976-13-07 - Highway To Hell EP
 |--+ Metallica
-|  |--+ 1982 - Kill'Em All
+|  |--+ 1982-12-21 - Kill'Em All
 ...
 ```
 
@@ -48,7 +48,7 @@ Here is an example of properly named files, following this naming convention (th
 ```
 + MyLib
 |--+ AC-DC
-│  │--+ 1975 - T.N.T. - Single
+│  │--+ 1975-04-16 - T.N.T. - Single
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - 101 - AC-DC, Metallica - T.N.T. (feat. M, Nuno Bettencourt) (2Pac, Tao H Remix).flac
 |  |  |--+ AC-DC - 1975 - T.N.T. - Single - Front.jpg
 ...
@@ -76,7 +76,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `LABEL` | `TCOP` | `%label%`\* | The release's label |
 | `LANGUAGE` | `TLAN` | `%country%`\* | The album artist origin\*\*\*\* |
 | `COMPILATION` | `TCMP` | `%compilation%` | The compilation type\*\*\*\*\* |
-| `RELEASEDATE` | `TDOR` | `%release date%` | The release date |
+| `RELEASEDATE` | `TDOR` | `%release date%` | The release day |
 | `COVER` | `APIC` | `cover` | The album cover |
 
 \* If more than one artist, separate them alphabetically ordered, semicolon separated ('**;** ')
@@ -100,10 +100,9 @@ Let's admit the following, exagerated, *MyLib* library as example:
 ```
 + MyLib
 |--+ AC-DC
-│  │--+ 2018 - New Remix - Single
+│  │--+ 2018-04-16 - New Remix - Single
 |  |  |--+ AC-DC - 2018 - New Remix - Single - 101 - Metallica, Yes - Through The Never (feat. Daniels, Jack) (AC-DC Remix).flac
 |  |  |--+ AC-DC - 2018 - New Remix - Single - Front.jpg
-|  |--+ AC-DC.jpg
 ```
 
 In this configuration, **AC-DC** is the release artist, the album was released in **2018**, under the name **New Remix - Single**. The only track is part of the disc **1**, with the track number **01**. **Metallica** and **Yes** are the track original artists. The track title is **Through The Never (feat. Jack, Daniels) (AC-DC Remix)**. The track is featuring **Daniels** and **Jack** artists and the remixer name is **AC-DC**. The composer tag, the producer tag, the label tag, the genre tag, the language tag, the release date tag and the compilation tag must be retrieved from the internet (or from your knowledge). Here are the suggested tags for this example track:
@@ -125,6 +124,6 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Producer** | Bob Erzin |
 | **Label** | Atlantic Records |
 | **Language** | AUS |
-| **Release date** | 2018-04-20 |
+| **Release date** | 2018-04-16 |
 | **Compilation** | 0 |
 | **Cover** | AC-DC - 2018 - New Remix - Single - Front.jpg |
