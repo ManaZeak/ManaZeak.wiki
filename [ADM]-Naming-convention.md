@@ -76,7 +76,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `LABEL` | `TCOP` | `%label%`\* | The release's label |
 | `LANGUAGE` | `TLAN` | `%country%`\* | The album artist origin\*\*\*\* |
 | `COMPILATION` | `TCMP` | `%compilation%` | The compilation type\*\*\*\*\* |
-| `RELEASEDATE` | `TDOR` | `%release date%` | The release day |
+| `RELEASEDATE` | `TDOR` | `%release date%` | The release day (YYYY-MM-DD) |
 | `COVER` | `APIC` | `cover` | The album cover |
 
 \* If more than one artist, separate them alphabetically ordered, semicolon separated ('**;** ')
