@@ -59,7 +59,7 @@ Here is an example of properly named files, following this naming convention (th
 Images metadata do not require a specific tagging process. Audio file in the contrary must be properly filled with miscelaneous metadata to ensure the best experience in *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. Before filling the tags, here is a description of each [ID3](https://en.wikipedia.org/wiki/ID3) field used, and how to compose them :
 
 | Vorbis | ID3 | Description | Syntax |
-|:------:| --- | ----------- | ------ |
+| ------ | --- | ----------- | ------ |
 | `TITLE` | `TIT2` | `%title%` (feat. `%featuring%`\*) (`%remixer%`\* Remix) | The track title, including feat and remix if any |
 | `ARTIST` | `TPE1` | `%artist%`\* or `%remixer%`\* | The artist that performs the track. The remixer artists if any |
 | `DATE` | `TDRC` | `%year%` | The track release year |
