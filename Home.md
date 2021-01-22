@@ -2,19 +2,20 @@ Welcome to the ManaZeak wiki, which contains some reading for administrators, de
 
 ## Project [PRJ]
 
-- [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Contributing-to-ManaZeak)
-- [ManaZeak installation](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-ManaZeak-installation)
-- [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Troubleshooting)
+- [Audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Naming-convention)
+- [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Supported-genres-and-styles)
 
 ## Administrators [ADM]
 
-- [Audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Naming-convention)
-- [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Supported-genres-and-styles)
+- [Features list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Features-list)
+- [ManaZeak installation](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-ManaZeak-installation)
 - [Script mzk.sh](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Script-mzk.sh)
+- [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Troubleshooting)
 - [Plugin management](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Plugins)
 
 ## Developers [DEV]
 
+- [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Contributing-to-ManaZeak)
 - [Documentation](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-Documentation)
 - [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-Color-convention)
 - [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-User-Permissions)
