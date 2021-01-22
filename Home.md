@@ -22,6 +22,7 @@ Easily manage a ManaZeak instance and deeply understand how it works so your ins
 
 Want to be a part of this journey? Here are several guidelines to contribute in any way to the ManaZeak development.
 
+- [Local environment](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Local-environment)
 - [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Contributing-to-ManaZeak)
 - [Documentation](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Documentation)
 - [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Color-convention)
