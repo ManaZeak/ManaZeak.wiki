@@ -15,8 +15,8 @@ Welcome to the ManaZeak wiki, which contains some reading for administrators, de
 
 ## Developers [DEV]
 
-- [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Contributing-to-ManaZeak)
-- [Documentation](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-Documentation)
-- [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-Color-convention)
-- [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-User-Permissions)
-- [Application API](https://github.com/ManaZeak/ManaZeak/wiki/[DEV]-Application-API)
+- [Contributing to ManaZeak](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Contributing-to-ManaZeak)
+- [Documentation](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Documentation)
+- [Color convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Color-convention)
+- [User permissions](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-User-Permissions)
+- [Application API](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Application-API)
