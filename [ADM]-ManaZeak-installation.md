@@ -1,48 +1,89 @@
-*Disclaimer*: This project has been developped on Linux systems ; we strongly recommend to use a linux operating system for an easy installation, either for development or production. On production environment, it is recommended to use a Debian distribution for better stability.
+## *Prerequisite*
 
-Ensure the following packages are installed on the system (refer to your distribution package manager):
+Read the [features list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Features-list) to know how ManaZeak works and how to prepare your data to experience the best.
 
-- ``docker``
-- ``docker-compose``
-- ``npm``
+As ManaZeak is a website, you must have both a server, with a Debian distribution installed on and a domain name, with a proper DNS record to match the server IP adress, so you can either reach the server in a web browser and using `ssh`. This machine will be referenced as **SERVER** in the following article.
 
-Once package dependencies are installed, add your user to the docker group:
+You also need another machine that contains your audio library, with files named and tagged according to the [audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Audio-Naming-convention). On this machine, ensure [SyncThing](https://github.com/syncthing/syncthing) is installed. Then, start [SyncThing](https://github.com/syncthing/syncthing) and click on the *Add Folder* button in the GUI, and set the label/path of your audio library folder, so you're able to sync those audio files with the **SERVER** automatically, without the need of a FTP interface. This machine will be referenced as **LOCAL** in the following article.
 
-``# sudo usermod -aG docker $USER``
+In the following article, we assume that you own `mydomain.org` and demonstrate how to install ManaZeak on a production environment, aka **SERVER**. For development use, refer to this [article](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Local-environment).
 
-# ManaZeak up and running
+## Preparing the server
 
-Clone the source code repository:
+Remotely connect to the **SERVER** and install `nginx`, `docker`, `docker-compose` and `npm` on it. When those requirements are met, add your user to the docker group (`sudo usermod -aG docker $USER`).
 
-``$ git clone https://github.com/ManaZeak/ManaZeak && cd ManaZeak/``
+Configure the nginx's `sites-enabled` so it contains the two following entries, to expose both ManaZeak and its SyncThing instance :
 
-Duplicate the `.env.example` file into an `.env` file that you then modify:
+```Nginx
+# /etc/nginx/sites-enabled/
 
-- `DB_DATA`, the path where to store the ManaZeak database files
-- `DB_PASSWORD`, the database root password
-- `LIBRARY_PATH`, the path to the audio files (see the [naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Naming-convention))
-- `RESOURCES_PATH`, the path which lead to artists profile pics, genre images and label logos
-- `BACK_TARGET`, the backend app target, let it be `app`
+# Expose ManaZeak on mydomain.org
+# Ensure you've created a DNS record for it on your domain
+server {
+    server_name mydomain.org;
+    location / {
+        proxy_pass http://127.0.0.1:8080/;
+    }
+}
+# Expose the associated SyncThing instance on syncthing.mydomain.org
+# You must create a DNS record for this subdomain as well
+server {
+    server_name syncthing.mydomain.org;
+    location / {
+        proxy_pass http://127.0.0.1:8384/;
+    }
+}
+```
 
-Save the edited `.env` file and build the app:
+On the **SERVER**, prepare one folder for the repository, another for its database, another for the audio files and a last one for the library assets. The location doesn't really matter but avoid to put the database folder in the source code folder, as well as `audio/` and `assets/`. Here is an example folder structure, in `/home/foobar/`, that we'll use along this article:
 
-``$ docker-compose build``
-``$ docker-compose up -d``
+```
+manazeak/
+    assets/
+    audio/
+    database/
+    source/
+```
 
-At this point, you can check the state of all the docker containers using `$ docker ps -a`. If all containers are up and running, the last thing to do is to build the frontend assets, using:
+Clone the [ManaZeak](https://github.com/ManaZeak/ManaZeak) repository in the `source/` folder you've created to fetch the source code. The **SERVER** is now ready for ManaZeak to install itself.
 
-``$ npm run dev``
+## Installing ManaZeak
 
-or
+The repository provides a bash script for administator operations. To create an instance, `cd` in the `source/` folder and execute `mzk.sh --init` to fill all the required information ManaZeak needs:
 
-``npm run prod``
+- `DB_DATA` leading to the `database/` folder ;
+- `DB_PASSWORD` with a strong password ;
+- `LIBRARY_PATH` leading to the `audio/` folder ;
+- `RESOURCES_PATH` leading to the `assets/` folder ;
 
-Finally, if everything is OK with [Docker](https://github.com/docker) and with [Webpack](https://github.com/webpack/webpack), grab a browser and go to [127.0.0.1/](127.0.0.1/)
+Then run `mzk.sh --install` to create docker images. You can now start ManaZeak, using `mzk.sh start prod`. For more information about this administrator script, check the [mzk.sh script](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Script-mzk.sh) entry of the wiki.
 
-By default, the root user of this instance is `JESUS`, with `JESUS` as a password*.
+## Loading the audio library
 
-*Changing this password on a production environment may be a good idea.
+At this point, ManaZeak is running, but has no audio file to scan. Start SyncThing on **LOCAL** which will open a browser tab, and open `syncthing.mydomain.com` in another tab. It is highly recommended that you set a username and a password to access the **SERVER**'s SyncThing GUI, as it contains critical information about your audio library. As for the database password, choose a strong and different one.
 
-# [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/Troubleshooting)
+In the **LOCAL** GUI, click on *Add Remote Device*, and paste the **SERVER** SyncThing ID into the appropriated modal field. Then go in the *Sharing* tab of that modal, and check the shared audio library folder you've made in *prerequisite*.
 
-See associated wiki entry.
+Now, in the **SERVER** GUI, wait a few minutes to see the invitation to link **LOCAL** to **SERVER**. Accept it, and wait again for the **SERVER** GUI to display the invitation to share the audio library folder. Accept it, and fill the folder path with the one that leads to `audio/`.
+
+You can leave your machines for a few times (depending on your audio library size and internet connection) so they can synchronize the shared folder. When those machines are *Up to Date*, it means that all the audio library is both on the **SERVER** and the **LOCAL** machine. You're now almost ready to start using ManaZeak.
+
+## Scanning the audio library
+
+Open a web browser at `mydomain.org`, and in the login page, use *JESUS* as username, and *admin* as password. It is the super user of the instance, so the first thing you need to do, is to go in the **Menu > User Profile** page, so you can change the super user password. As for databse and SyncThing **SERVER** GUI, choose a strong and different one.
+
+Now that it's done, go in the **Menu > Administration** page, in the **Library** tab, in order to perform a scan on the audio library freshly downloaded. This operation may take a while depending on your **SERVER** configuration, and the amount of files you have. The user interface will be partially available during this operation, to avoid any ungraceful bug.
+
+When the scan is done, you'll be able to browse the audio library straight into the ManaZeak interface. You're now good to go, and invite user!
+
+## Inviting user
+
+While still logged in with **JESUS**, go in the **Menu > User Profile** page. In this page, you have a field with an invitation code; this code is required when registering a new user, to avoid publicness of your audio library. This code change each time a new user consumes it to ensure they are not reusable. The user which consumed it will become your godchild.
+
+Share this invitation code as a text, or use the quick link button to generate an url that will autofill the invitation field of the registration page.
+
+Because ManaZeak is meant to be used by your closed friends, this system allows a maximum depth of 3 from **JESUS**. Meaning that users that are **JESUS**'s godchild, or users that have as godfather, one of **JESUS**'s godchild will have an invitation code in their User Profile page. Otherwise, they wont be allowed to invite anyone to the instance. If however, you want to modify this depth, modify the value in the `/back/src/main/resources/application.properties` file, then rebuild the instance.
+
+---
+
+- [troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Troubleshooting).
