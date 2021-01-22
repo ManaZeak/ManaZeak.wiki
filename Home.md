@@ -4,7 +4,7 @@ Welcome to the ManaZeak wiki, which contains some reading for administrators, de
 
 Here are some common guidelines on how to properly name audio files, and fill their metadata so you get the most out of them in ManaZeak.
 
-- [Audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Naming-convention)
+- [Audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Audio-Naming-convention)
 - [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Supported-genres-and-styles)
 
 ## Administrators [ADM]
