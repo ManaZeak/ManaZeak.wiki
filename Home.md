@@ -2,8 +2,8 @@ Welcome to the ManaZeak wiki, which contains some reading for administrators, de
 
 ## Project [PRJ]
 
-- [Audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Naming-convention)
-- [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Supported-genres-and-styles)
+- [Audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Naming-convention)
+- [Supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Supported-genres-and-styles)
 
 ## Administrators [ADM]
 
