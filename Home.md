@@ -9,9 +9,9 @@ Welcome to the ManaZeak wiki, which contains some reading for administrators, de
 
 - [Features list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Features-list)
 - [ManaZeak installation](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-ManaZeak-installation)
-- [Script mzk.sh](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Script-mzk.sh)
-- [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/[PRJ]-Troubleshooting)
-- [Plugin management](https://github.com/ManaZeak/ManaZeak/wiki/[ADM]-Plugins)
+- [Script mzk.sh](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Script-mzk.sh)
+- [Troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Troubleshooting)
+- [Plugin management](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Plugins)
 
 ## Developers [DEV]
 
