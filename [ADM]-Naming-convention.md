@@ -69,7 +69,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `TRACKNUMBER` | `TRCK` | `%track number%` | The track number relative to the disc number |
 | `TRACKTOTAL` | `TRCK`\*\* | `%total track%` | The total track number in album |
 | `PERFORMER` | `TOPE` | `%artist%`\* and `%featuring%`\* concatenation | It contains both the track artist and the featuring artist if any |
-| `GENRE` | `TCON` | `%genre%` | Any [supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/NC-Supported-genres-and-styles), `;` separated |
+| `GENRE` | `TCON` | `%genre%` | Any [supported genres and styles](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Supported-genres-and-styles), `;` separated |
 | `COMPOSER` | `TCOM` | `%artist%` (`%artist real name%`\*\*\*) \* | It contains the track artist, with the artist real name in parenthesis if any |
 | `ALBUMARTIST` | `TPE2` | `%album artist%`\* | The album %release artist% |
 | `PRODUCER` | `TPUB` | `%producer%`\* | The release's producer |
