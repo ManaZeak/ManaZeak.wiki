@@ -49,14 +49,14 @@ Clone the [ManaZeak](https://github.com/ManaZeak/ManaZeak) repository in the `so
 
 ## Installing ManaZeak
 
-The repository provides a bash script for administator operations. To create an instance, `cd` in the `source/` folder and execute `mzk.sh --init` to fill all the required information ManaZeak needs:
+The repository provides a bash script for administator operations. To create an instance, `cd` in the `source/` folder and execute `mzk.sh --install` to fill all the required information ManaZeak needs:
 
 - `DB_DATA` leading to the `database/` folder ;
 - `DB_PASSWORD` with a strong password ;
 - `LIBRARY_PATH` leading to the `audio/` folder ;
 - `RESOURCES_PATH` leading to the `assets/` folder ;
 
-Then run `mzk.sh --install` to create docker images. You can now start ManaZeak, using `mzk.sh start prod`. For more information about this administrator script, check the [mzk.sh script](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Script-mzk.sh) entry of the wiki.
+You can now start ManaZeak, using `mzk.sh --start prod`. For more information about this administrator script, check the [mzk.sh script](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Script-mzk.sh) entry of the wiki.
 
 ## Loading the audio library
 
