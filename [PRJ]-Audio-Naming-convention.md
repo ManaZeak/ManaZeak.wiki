@@ -5,6 +5,8 @@ This article aims to explain how to properly organize your files, and how to tag
 - [File tagging](#file-tagging)
 - [Full example](#full-example)
 
+Those points describes the baseline tagging convention for modern compositions. For classical ones, refer to the last point after the Full Example.
+
 # Folder structure
 
 The folder structure is a central element that must be properly applied to embrace the full capabilities of *[ManaZeak](https://github.com/ManaZeak/ManaZeak)*. This is because some database information are directly inferred from this structure, which is why building the library requires extreme care. Here are the common guidelines :
@@ -127,3 +129,11 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Release date** | 2018-04-16 |
 | **Compilation** | 0 |
 | **Cover** | AC-DC - 2018 - New Remix - Single - Front.jpg |
+
+# Classical pieces
+
+In addition to all the previously explained tags, classical pieces requires some more tags, to properly store all useful information. Those tags may not be available in mp3 files.
+
+The `OPUS` tag must contain the piece opus, according to the composer's catalog. It's this strange number (that starts with *BWV* for Bach, *RV* for Vivaldi etc). It allow ManaZeak to sort a composer's catalog, regardless the orchestra that plays it.
+
+An optionnal `SUBTITLE` may be provided, to store any additionnal information about the track movement (**Il quattro staggioni**, **Mass in C Dur** etc.). It was mainly made to avoid filename of more than 255 characters.
