@@ -66,7 +66,7 @@ Images metadata do not require a specific tagging process. Audio file in the con
 | `ARTIST` | `TPE1` | `%artist%`\* or `%remixer%`\* | The artist that performs the track. The remixer artists if any |
 | `DATE` | `TDRC` | `%year%` | The track release year |
 | `ALBUM` | `TALB` | `%album%` | The track album title |
-| `DISCUMBER` | `TPOS` | `%disc number%` | The track disc number |
+| `DISCNUMBER` | `TPOS` | `%disc number%` | The track disc number |
 | `DISCTOTAL` | `TPOS`\*\* | `%total disc%` | The total disc count in the album |
 | `TRACKNUMBER` | `TRCK` | `%track number%` | The track number relative to the disc number |
 | `TRACKTOTAL` | `TRCK`\*\* | `%total track%` | The total track number in album |
