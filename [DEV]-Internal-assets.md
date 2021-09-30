@@ -8,3 +8,5 @@ The is a folder per size of thumbnail :
 * `medium` -> 200x200
 * `small` -> 100x100
 * `tiny` -> 50x50 
+
+The cover is the md5 of the album path.
