@@ -1,6 +1,6 @@
 # Covers and thumbs storage
 
-The covers are store in the path `/resources/cover/`.
+The covers are store in the path `/resources/covers/`.
 
 The is a folder per size of thumbnail : 
 * `orig` -> the original size of the cover
