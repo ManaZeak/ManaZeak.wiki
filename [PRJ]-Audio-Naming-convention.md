@@ -109,10 +109,14 @@ ManaZeak also support tags that are not mandatory to properly run, but do add so
 | `MOOD` | `TMOO` | `%mood` | The track moodbar as an array of length 3000 |
 | `BPM` | `TBPM` | `%bpm` | The track bpm\* |
 | `INITIALKEY` | `TKEY` | `%key` | The track tonal key\* |
+| `LOCATION` | `TKEY` | `%location` | The list of studios where the track where recorded\* |
+| `RECORDINGDATE` | `TKEY` | `%recorddate` | The date range for track recording\*** |
 
 \* If more than one value, separate them alphabetically ordered, semicolon separated ('**;** ')
 
 \** Partly supported tags for ID3, needs to be written in user frame.
+
+\*** Format dates as YYYY-MM-DD/YYY-MM-DD with first date being the record begining and last date being the ending date
 
 ---
 
