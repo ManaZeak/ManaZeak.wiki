@@ -93,6 +93,22 @@ Images metadata do not require a specific tagging process. Audio file in the con
 
 The album art file (*1000x1000*) must be embedded in all audio file as the *Front cover*. Some other tags can be filled, such as BPM, Key, Lyrics, Comment, Genre, Style, Producer etc, but they need to be manually fetched from the internet.
 
+## Extended tags
+
+ManaZeak also support tags that are not mandatory to properly run, but do add some cool flavor to tracks, albums and artists pages. Here is the list of extended tags :
+
+| Vorbis | ID3 | Description | Syntax |
+| ------ | --- | ----------- | ------ |
+| `ARRANGER` | `TIPL` | `%arranger%` | The artist that made the track arragements |
+| `CATALOGNUMBER` | `TXXX`\* | `%catalog%` | The release catalog number in label's catalog |
+| `EAN/UPN` | `TXXX`\* | `%upcean%` | The release unique barcode |
+| `ENGINEER` | `TXXX`\* | `%engineer%` | The mixing and mastering engineer that worked on track |
+| `ISRC` | `TSRC` | `%isrc%` | The track unique ISRC code |
+| `LYRICIST` | `TEXT` | `%author%` | The track lyrics writter |
+| `LYRICS` | `TXXX`\* | `%lyrics%` | The track lyrics |
+
+\* Partly supported tags for ID3, needs to be written in user frame.
+
 ---
 
 # Full example
