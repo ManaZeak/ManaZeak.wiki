@@ -9,4 +9,4 @@ The is a folder per size of thumbnail :
 * `small` -> 100x100
 * `tiny` -> 50x50 
 
-The cover is the md5 of the album path.
+The cover filee name is the md5 of the album path.
