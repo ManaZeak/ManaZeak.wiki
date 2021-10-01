@@ -100,7 +100,7 @@ ManaZeak also support tags that are not mandatory to properly run, but do add so
 | Vorbis | ID3 | Description | Syntax |
 | ------ | --- | ----------- | ------ |
 | `ARRANGER` | `TIPL` | `%arranger%` | The artist that made the track arragements\* |
-| `CATALOGNUMBER` | `TXXX`\* | `%catalog%` | The release catalog number in label's catalog |
+| `CATALOGNUMBER` | `TXXX`\** | `%catalog%` | The release catalog number in label's catalog |
 | `EAN/UPN` | `TXXX`\** | `%upcean%` | The release unique barcode |
 | `ENGINEER` | `TXXX`\** | `%engineer%` | The mixing and mastering engineer that worked on track\* |
 | `ISRC` | `TSRC` | `%isrc%` | The track unique ISRC code |
@@ -109,8 +109,8 @@ ManaZeak also support tags that are not mandatory to properly run, but do add so
 | `MOOD` | `TMOO` | `%mood` | The track moodbar as an array of length 3000 |
 | `BPM` | `TBPM` | `%bpm` | The track bpm\* |
 | `INITIALKEY` | `TKEY` | `%key` | The track tonal key\* |
-| `LOCATION` | `TKEY` | `%location` | The list of studios where the track where recorded\* |
-| `RECORDINGDATE` | `TKEY` | `%recorddate` | The date range for track recording\*** |
+| `LOCATION` | `TXXX`\** | `%location` | The list of studios where the track where recorded\* |
+| `RECORDINGDATE` | `TXXX`\** | `%recorddate` | The date range for track recording\*** |
 
 \* If more than one value, separate them alphabetically ordered, semicolon separated ('**;** ')
 
