@@ -99,12 +99,12 @@ ManaZeak also support tags that are not mandatory to properly run, but do add so
 
 | Vorbis | ID3 | Description | Syntax |
 | ------ | --- | ----------- | ------ |
-| `ARRANGER` | `TIPL` | `%arranger%` | The artist that made the track arragements |
+| `ARRANGER` | `TIPL` | `%arranger%` | The artist that made the track arragements\* |
 | `CATALOGNUMBER` | `TXXX`\* | `%catalog%` | The release catalog number in label's catalog |
 | `EAN/UPN` | `TXXX`\** | `%upcean%` | The release unique barcode |
-| `ENGINEER` | `TXXX`\** | `%engineer%` | The mixing and mastering engineer that worked on track |
+| `ENGINEER` | `TXXX`\** | `%engineer%` | The mixing and mastering engineer that worked on track\* |
 | `ISRC` | `TSRC` | `%isrc%` | The track unique ISRC code |
-| `LYRICIST` | `TEXT` | `%author%` | The track lyrics writter |
+| `LYRICIST` | `TEXT` | `%author%` | The track lyrics writers\* |
 | `LYRICS` | `USLT` | `%lyrics%` | The track lyrics |
 | `MOOD` | `TMOO` | `%mood` | The track moodbar as an array of length 3000 |
 | `BPM` | `TBPM` | `%bpm` | The track bpm\* |
