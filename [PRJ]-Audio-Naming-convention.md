@@ -149,11 +149,23 @@ In this configuration, **AC-DC** is the release artist, the album was released i
 | **Performer** | AC-DC; Daniels; Jack|
 | **Composer** | Metallica (James); Yes (Andy, Ian) |
 | **Producer** | Bob Erzin |
-| **Label** | Atlantic Records |
+| **Label** | Messe Basse Production Records |
 | **Language** | AUS |
 | **Release date** | 2018-04-16 |
 | **Compilation** | 0 |
 | **Cover** | AC-DC - 2018 - New Remix - Single - Front.jpg |
+| **Arranger** | Jack Daniels |
+| **Catalog** | MBPLP198 |
+| **EAN/UPN** | 0913213252806 |
+| **Engineer** | Bob Rock |
+| **ISRC** | FR9600000000 |
+| **Author** | Jim Morrisson |
+| **Lyrics** | Bla bla bla, I'm a singer... |
+| **Mood** | [255,0,0,255,255,255...] |
+| **BPM** | 190; 130; 190 |
+| **Key** | C min; A Maj |
+| **Location** | Studio Gwak (Hollywood, USA) |
+| **Recording Date** | 1992-04-16/2021-10-01 |
 
 # Classical pieces
 
