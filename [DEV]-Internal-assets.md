@@ -19,3 +19,5 @@ There is a folder per size of the moodbar :
 * `ld` -> 1x500
 * `std` -> 1x1000
 * `hd` -> 1x2000
+
+The name is the md5 of the track path.
