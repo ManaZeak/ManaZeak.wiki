@@ -11,7 +11,7 @@ There is a folder per size of thumbnail :
 
 The cover filee name is the md5 of the album path.
 
-# Moodbar and thumbs storage
+# Moodbar storage
 
 The moodbar are stored in the path `/resources/moods/`.
 
