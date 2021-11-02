@@ -40,6 +40,7 @@ This short array version is made to be used anywhere you want, just copy paste a
 - Bluegrass ;
 - Blues ;
 - Blues Rock ;
+- Bolero ;
 - Boogaloo ;
 - Boogie Rock ;
 - Boom Bap ;
@@ -52,6 +53,7 @@ This short array version is made to be used anywhere you want, just copy paste a
 - Broken Beat ;
 - Brostep ;
 - Calypso ;
+- Canterbury Rock ; 
 - Celtic ;
 - Celtic Rock ;
 - Chanson Française ;
