@@ -1,4 +1,4 @@
-ManaZeak convention recommends to use one of the following 307 genres and styles to tag your files. These are determined from a study made on genre taxonomy ; this study should be someday published here and used in ManaZeak app, if you have any question about it, contact [arthur.beaulieu@manazeak.org](mailto:arthur.beaulieu@manazeak.org).
+ManaZeak convention recommends to use one of the following 310 genres and styles to tag your files. These are determined from a study made on genre taxonomy ; this study should be someday published here and used in ManaZeak app, if you have any question about it, contact [arthur.beaulieu@manazeak.org](mailto:arthur.beaulieu@manazeak.org).
 
 ## Short version
 
