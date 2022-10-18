@@ -1,6 +1,3 @@
-ARTICLE REFACTORING IN PROGRESS...
-
-
 This article aims to explain how to properly organize your files, and how to tag them so you get the most out of *ManaZeak*. Here is the table of contents :
 
 - [Folder structure](#folder-structure)
@@ -263,11 +260,11 @@ The album art file (*1000x1000*) must be embedded in all audio file as the *Fron
 | `ISRC` | `TSRC` | `%isrc%` | The track unique ISRC code |
 | `LYRICIST` | `TEXT` | `%author%` | The track lyrics writers\* |
 | `LYRICS` | `USLT` | `%lyrics%` | The track lyrics |
-| `MOOD` | `TMOO` | `%mood` | The track moodbar as an array of length 3000 |
-| `BPM` | `TBPM` | `%bpm` | The track bpm\* |
-| `INITIALKEY` | `TKEY` | `%key` | The track tonal key\* |
-| `LOCATION` | `TXXX`\** | `%location` | The list of studios where the track where recorded\* |
-| `RECORDINGDATE` | `TXXX`\** | `%recorddate` | The date range for track recording\*** |
+| `MOOD` | `TMOO` | `%mood%` | The track moodbar as an array of length 3000 |
+| `BPM` | `TBPM` | `%bpm%` | The track bpm\* |
+| `INITIALKEY` | `TKEY` | `%key%` | The track tonal key\* |
+| `LOCATION` | `TXXX`\** | `%location%` | The list of studios where the track where recorded\* |
+| `RECORDINGDATE` | `TXXX`\** | `%recorddate%` | The date range for track recording\*** |
 
 \* If more than one value, separate them alphabetically ordered, semicolon separated ('**;** ')
 
