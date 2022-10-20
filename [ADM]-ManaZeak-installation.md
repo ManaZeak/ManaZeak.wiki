@@ -1,12 +1,12 @@
 ## *Prerequisite*
 
-Read the [features list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Features-list) to know how ManaZeak works and how to prepare your data to experience the best.
+*Have you read the [features list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Features-list) to know how ManaZeak works and how to prepare your data to experience the best?*
 
 As ManaZeak is a website, you must have both a server, with a Debian distribution installed on and a domain name, with a proper DNS record to match the server IP adress, so you can either reach the server in a web browser and using `ssh`. This machine will be referenced as **SERVER** in the following article.
 
 You also need another machine that contains your audio library, with files named and tagged according to the [audio naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Audio-Naming-convention). On this machine, ensure [SyncThing](https://github.com/syncthing/syncthing) is installed. Then, start [SyncThing](https://github.com/syncthing/syncthing) and click on the *Add Folder* button in the GUI, and set the label/path of your audio library folder, so you're able to sync those audio files with the **SERVER** automatically, without the need of a FTP interface. This machine will be referenced as **LOCAL** in the following article.
 
-In the following article, we assume that you own `mydomain.org` and demonstrate how to install ManaZeak on a production environment, aka **SERVER**. For development use, refer to this [article](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Local-environment).
+In the following article, we assume that you own `mydomain.org` and demonstrate how to install ManaZeak on a production environment (even if we strongly discourage to host a production instance yet), aka **SERVER**. For development use, refer to this [article](https://github.com/ManaZeak/ManaZeak/wiki/%5BDEV%5D-Local-environment).
 
 ## Preparing the server
 
@@ -42,6 +42,7 @@ manazeak/
     assets/
     audio/
     database/
+    logs/
     source/
 ```
 
@@ -49,12 +50,14 @@ Clone the [ManaZeak](https://github.com/ManaZeak/ManaZeak) repository in the `so
 
 ## Installing ManaZeak
 
-The repository provides a bash script for administator operations. To create an instance, `cd` in the `source/` folder and execute `mzk.sh --install` to fill all the required information ManaZeak needs:
+The repository provides a bash script for administator operations. To create an instance, `cd` in the `source/` folder and execute `mzk.sh --install` and fill all the required information ManaZeak needs:
 
 - `DB_DATA` leading to the `database/` folder ;
 - `DB_PASSWORD` with a strong password ;
 - `LIBRARY_PATH` leading to the `audio/` folder ;
-- `RESOURCES_PATH` leading to the `assets/` folder ;
+- `ASSETS_PATH` leading to the `assets/` folder, external assets (artist picture, genre image etc) ;
+- `RESOURCES_PATH` leading to the `source/` folder, internal assets (image thumbs etc) ;
+- `LOGS_PATH` leading to the `logs/` folder ;
 
 You can now start ManaZeak, using `mzk.sh --start prod`. For more information about this administrator script, check the [mzk.sh script](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Script-mzk.sh) entry of the wiki.
 
