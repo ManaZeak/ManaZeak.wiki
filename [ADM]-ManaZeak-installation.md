@@ -89,4 +89,4 @@ Because ManaZeak is meant to be used by your closed friends, this system allows 
 
 ---
 
-If for any reasons, you encounter an issue in the previous states, check the [troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/%5BPRJ%5D-Troubleshooting) wiki article to see those issues can be easily corrected. Feel free to contact [support@manazeak.org](support@manazeak.org) if this article doesn't help you go through the installation process.
+If for any reasons, you encounter an issue in the previous states, check the [troubleshooting](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Troubleshooting) wiki article to see those issues can be easily corrected. Feel free to contact [support@manazeak.org](support@manazeak.org) if this article doesn't help you go through the installation process.
