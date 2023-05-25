@@ -29,35 +29,32 @@ In the `artists/txt/` sub-folder, you can create a `JSON` file for each artists,
 
 ```json
 {
-    "name": "Teminite",
-    "yearsActive": "2013-XXXX",
-    "originCountry": "GBR",
-    "bio": "The artist biography",
-    "links": [{
-        "type": "facebook",
-        "url": "https://www.facebook.com/Teminite/"
-    }, {
-        "type": "soundcloud",
-        "url": "https://soundcloud.com/teminite/"
-    }, {
-        "type": "beatport",
-        "url": "https://www.beatport.com/artist/teminite/332510/"
-    }, {
-        "type": "discogs",
-        "url": "https://www.discogs.com/fr/artist/3316622-Teminite/"
-    }],
-    "members": [{
-        "name": "Sam Norris",
-        "birth": "1997-08-31",
-        "death": "",
-        "placeOfBirth": "Branstaple",
-        "countryOfBirth": "GBR",
-        "yearsActive": "2013-XXXX",        
-        "bio": "The member biography"
-    }],
+  "type": "",
+  "name": "",
+  "realName": "",
+  "alias": [],
+  "originCountry": ["XXX"],
+  "birth": "YYYY-MM-DD",
+  "placeOfBirth": "",
+  "countryOfBirth": "",
+  "death": "YYYY-MM-DD",
+  "placeOfDeath": "",
+  "countryOfDeath": "",
+  "yearsActive": "YYYY-YYYY",
+  "members": [],
+  "pastMembers": [],
+  "links": [],
+  "artists": [],
+  "genres": [],
+  "labels": [],
+  "bio": {
+    "en": ""
+  },
   "testimony": {
-    "from": "the tesimony author",
-    "text": "Some words the author used to describe or talk about the artist"
+    "en": {
+      "from": "",
+      "text": ""
+    }
   }
 }
 ```
@@ -72,7 +69,21 @@ In the `genres/txt/` sub-folder, you can store textual information about the gen
 
 ```json
 {
-    "description": "The genre description"
+  "name": "Cloud Rap",
+  "alias": [],
+  "start": "YYYY",
+  "end": "YYYY",
+  "originCountry": ["XXX],
+  "places": ["XXX"],
+  "yearsActive": "YYYY-YYYY",
+  "parent": "",
+  "influences": [],
+  "subgenres": [],
+  "artists": [],
+  "labels": [],
+  "desc": {
+    "en": ""
+  }
 }
 ```
 
@@ -121,10 +132,16 @@ In the `labels/txt/` sub-folder, you can store the labels' textual information i
 
 ```json
 {
-    "name": "Elektra Records",
-    "yearsActive": "1950-XXXX",
-    "originCountry": "USA",
-    "mainArtists": ["Metallica", "Mötley Crûe", "Queen", "The Doors"]
+  "name": "",
+  "alias": [],
+  "start": "",
+  "end": "",
+  "originCountry": [],
+  "yearsActive": "YYYY-YYYY",
+  "artists": [],
+  "desc": {
+    "en": ""
+  }
 }
 ```
 
