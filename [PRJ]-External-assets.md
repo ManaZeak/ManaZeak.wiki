@@ -73,7 +73,7 @@ In the `genres/txt/` sub-folder, you can store textual information about the gen
   "alias": [],
   "start": "YYYY",
   "end": "YYYY",
-  "originCountry": ["XXX],
+  "originCountry": ["XXX"],
   "places": ["XXX"],
   "yearsActive": "YYYY-YYYY",
   "parent": "",
