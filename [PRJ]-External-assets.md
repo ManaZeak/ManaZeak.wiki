@@ -40,7 +40,7 @@ In the `artists/txt/` sub-folder, you can create a `JSON` file for each artists,
   "death": "YYYY-MM-DD",
   "placeOfDeath": "",
   "countryOfDeath": "",
-  "yearsActive": ["YYYY-YYYY", "YYYY-YYYY"]
+  "yearsActive": ["YYYY-YYYY", "YYYY-YYYY"],
   "members": [],
   "pastMembers": [],
   "links": [],
@@ -72,7 +72,7 @@ In the `genres/txt/` sub-folder, you can store textual information about the gen
   "end": "YYYY",
   "originCountry": ["XXX"],
   "places": ["XXX"],
-  "yearsActive": "YYYY-YYYY",
+  "yearsActive": ["YYYY-YYYY", "YYYY-YYYY"],
   "parent": "",
   "influences": [],
   "subgenres": [],
@@ -132,7 +132,7 @@ In the `labels/txt/` sub-folder, you can store the labels' textual information i
   "start": "",
   "end": "",
   "originCountry": [],
-  "yearsActive": "YYYY-YYYY",
+  "yearsActive": ["YYYY-YYYY", "YYYY-YYYY"],
   "desc": {
     "en": ""
   }
