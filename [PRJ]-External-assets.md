@@ -76,8 +76,6 @@ In the `genres/txt/` sub-folder, you can store textual information about the gen
   "parent": "",
   "influences": [],
   "subgenres": [],
-  "artists": [],
-  "labels": [],
   "desc": {
     "en": ""
   }
@@ -135,7 +133,6 @@ In the `labels/txt/` sub-folder, you can store the labels' textual information i
   "end": "",
   "originCountry": [],
   "yearsActive": "YYYY-YYYY",
-  "artists": [],
   "desc": {
     "en": ""
   }
