@@ -44,9 +44,6 @@ In the `artists/txt/` sub-folder, you can create a `JSON` file for each artists,
   "members": [],
   "pastMembers": [],
   "links": [],
-  "artists": [],
-  "genres": [],
-  "labels": [],
   "bio": {
     "en": ""
   },
