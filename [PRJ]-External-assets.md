@@ -40,7 +40,7 @@ In the `artists/txt/` sub-folder, you can create a `JSON` file for each artists,
   "death": "YYYY-MM-DD",
   "placeOfDeath": "",
   "countryOfDeath": "",
-  "yearsActive": "YYYY-YYYY",
+  "yearsActive": ["YYYY-YYYY", "YYYY-YYYY"]
   "members": [],
   "pastMembers": [],
   "links": [],
